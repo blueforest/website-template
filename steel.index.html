@@ -1,0 +1,1073 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brands Corporation supplies industrial bearings, automation products, and lubricants across India.">
+  <title>Brands Corporation | Industrial Bearings &amp; Automation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["Arial", "Helvetica", "sans-serif"]
+          },
+          minHeight: {
+            "banner-sm": "32rem",
+            "banner-lg": "42rem",
+            "banner-content-sm": "18rem",
+            "banner-content-lg": "20rem"
+          },
+          keyframes: {
+            "banner-image-zoom": {
+              from: { transform: "scale(1)" },
+              to: { transform: "scale(1.08)" }
+            },
+            "banner-content-up": {
+              from: { opacity: "0", transform: "translateY(2rem)" },
+              to: { opacity: "1", transform: "translateY(0)" }
+            }
+          },
+          animation: {
+            "banner-image-zoom": "banner-image-zoom 6s ease-out forwards",
+            "banner-content-up": "banner-content-up 1.2s ease forwards"
+          },
+          transitionDuration: {
+            400: "400ms"
+          },
+          transitionDelay: {
+            450: "450ms"
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white font-sans text-slate-800 antialiased">
+
+  <!-- Header -->
+  <header class="site-header group/header fixed inset-x-0 top-0 z-40 border-b border-transparent bg-transparent shadow-none transition-[background-color,border-color,box-shadow] duration-300 ease-in-out [&.header-scrolled]:border-slate-200 [&.header-scrolled]:bg-white [&.header-scrolled]:shadow-sm">
+    <div class="flex h-16 items-center justify-between px-4 md:h-20 md:px-6 xl:hidden">
+      <a href="#" class="header-logo flex min-h-12 items-center gap-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-600" aria-label="Brands Corporation home">
+        <span class="leading-none">
+          <span class="header-logo-title block text-xl font-black italic tracking-tight text-white transition-colors duration-300 group-[.header-scrolled]/header:text-slate-600 md:text-2xl">BRANDS</span>
+          <span class="header-logo-subtitle block text-center text-xs font-bold text-white transition-colors duration-300 group-[.header-scrolled]/header:text-sky-700">CORPORATION</span>
+        </span>
+        <span class="grid grid-cols-3 gap-1" aria-hidden="true">
+          <span class="header-logo-dot h-2 w-2 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600"></span><span class="header-logo-dot h-2 w-2 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600"></span><span class="header-logo-dot h-2 w-2 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600"></span>
+          <span class="header-logo-dot h-2 w-2 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600"></span><span class="header-logo-dot h-2 w-2 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600"></span><span class="header-logo-dot h-2 w-2 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600"></span>
+          <span class="header-logo-dot h-2 w-2 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600"></span><span class="header-logo-dot h-2 w-2 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600"></span><span class="header-logo-dot h-2 w-2 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600"></span>
+        </span>
+      </a>
+
+      <details class="group relative">
+        <summary class="header-menu-toggle flex min-h-12 min-w-12 cursor-pointer list-none items-center justify-center rounded text-white transition-colors duration-300 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-600 group-[.header-scrolled]/header:text-sky-700 group-[.header-scrolled]/header:hover:bg-sky-50" aria-label="Open navigation menu">
+          <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </summary>
+        <nav class="absolute right-0 top-14 w-64 overflow-hidden rounded-md border border-slate-200 bg-white py-2 shadow-xl" aria-label="Mobile navigation">
+          <a href="#products" class="block px-5 py-3 font-semibold text-sky-700 hover:bg-sky-50">Products</a>
+          <a href="#brands" class="block px-5 py-3 font-semibold text-sky-700 hover:bg-sky-50">Brands We Serve</a>
+          <a href="#industries" class="block px-5 py-3 font-semibold text-sky-700 hover:bg-sky-50">Industries Served</a>
+          <a href="#about" class="block px-5 py-3 font-semibold text-sky-700 hover:bg-sky-50">About Us</a>
+          <a href="#contact" class="block px-5 py-3 font-semibold text-sky-700 hover:bg-sky-50">Contact</a>
+        </nav>
+      </details>
+    </div>
+
+    <div class="hidden h-28 w-full items-stretch xl:flex">
+      <a href="#" class="header-logo header-nav-divider flex w-1/5 shrink-0 items-center justify-center gap-3 border-r border-transparent px-6 transition-colors duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-sky-600 group-[.header-scrolled]/header:border-sky-500" aria-label="Brands Corporation home">
+        <span class="leading-none">
+          <span class="header-logo-title block text-4xl font-black italic tracking-tight text-white transition-colors duration-300 group-[.header-scrolled]/header:text-slate-600 2xl:text-7xl">BRANDS</span>
+          <span class="header-logo-subtitle block text-center text-xl font-bold text-white transition-colors duration-300 group-[.header-scrolled]/header:text-sky-700 2xl:text-2xl">CORPORATION</span>
+        </span>
+        <span class="grid grid-cols-3 gap-2" aria-hidden="true">
+          <span class="header-logo-dot h-3 w-3 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600 2xl:h-4 2xl:w-4"></span><span class="header-logo-dot h-3 w-3 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600 2xl:h-4 2xl:w-4"></span><span class="header-logo-dot h-3 w-3 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600 2xl:h-4 2xl:w-4"></span>
+          <span class="header-logo-dot h-3 w-3 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600 2xl:h-4 2xl:w-4"></span><span class="header-logo-dot h-3 w-3 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600 2xl:h-4 2xl:w-4"></span><span class="header-logo-dot h-3 w-3 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600 2xl:h-4 2xl:w-4"></span>
+          <span class="header-logo-dot h-3 w-3 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600 2xl:h-4 2xl:w-4"></span><span class="header-logo-dot h-3 w-3 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600 2xl:h-4 2xl:w-4"></span><span class="header-logo-dot h-3 w-3 rounded-full bg-white transition-colors duration-300 group-[.header-scrolled]/header:bg-sky-600 2xl:h-4 2xl:w-4"></span>
+        </span>
+      </a>
+
+      <nav class="flex min-w-0 flex-1 items-stretch justify-between px-8 2xl:px-10" aria-label="Primary navigation">
+        <div class="flex items-stretch gap-5 2xl:gap-12">
+          <a href="#products" class="header-nav-link flex items-center whitespace-nowrap px-2 text-lg font-bold text-white transition-colors duration-300 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-sky-600 motion-reduce:transition-none group-[.header-scrolled]/header:text-sky-700 group-[.header-scrolled]/header:hover:bg-sky-50 2xl:text-2xl">Products
+            <svg class="ml-2 h-4 w-4 fill-current" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.25 7.5 10 12.25 14.75 7.5z"/></svg>
+          </a>
+          <a href="#brands" class="header-nav-link flex items-center whitespace-nowrap px-2 text-lg font-bold text-white transition-colors duration-300 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-sky-600 motion-reduce:transition-none group-[.header-scrolled]/header:text-sky-700 group-[.header-scrolled]/header:hover:bg-sky-50 2xl:text-2xl">Brands We Serve</a>
+          <a href="#industries" class="header-nav-link flex items-center whitespace-nowrap px-2 text-lg font-bold text-white transition-colors duration-300 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-sky-600 motion-reduce:transition-none group-[.header-scrolled]/header:text-sky-700 group-[.header-scrolled]/header:hover:bg-sky-50 2xl:text-2xl">Industries Served</a>
+          <a href="#" class="header-nav-link flex items-center whitespace-nowrap px-2 text-lg font-bold text-white transition-colors duration-300 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-sky-600 motion-reduce:transition-none group-[.header-scrolled]/header:text-sky-700 group-[.header-scrolled]/header:hover:bg-sky-50 2xl:text-2xl">Certificates</a>
+        </div>
+        <div class="flex items-stretch gap-6 2xl:gap-10">
+          <a href="#about" class="header-nav-link flex items-center whitespace-nowrap px-2 text-lg font-bold text-white transition-colors duration-300 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-sky-600 motion-reduce:transition-none group-[.header-scrolled]/header:text-sky-700 group-[.header-scrolled]/header:hover:bg-sky-50 2xl:text-2xl">About Us</a>
+          <a href="#" class="header-nav-link flex items-center whitespace-nowrap px-2 text-lg font-bold text-white transition-colors duration-300 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-sky-600 motion-reduce:transition-none group-[.header-scrolled]/header:text-sky-700 group-[.header-scrolled]/header:hover:bg-sky-50 2xl:text-2xl">Careers</a>
+        </div>
+      </nav>
+
+      <a href="#contact" class="header-nav-link header-nav-divider flex w-44 shrink-0 items-center justify-center border-l border-transparent px-5 text-lg font-bold text-white transition-colors duration-300 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-sky-600 motion-reduce:transition-none group-[.header-scrolled]/header:border-sky-500 group-[.header-scrolled]/header:text-sky-700 group-[.header-scrolled]/header:hover:bg-sky-50 2xl:text-2xl">Contact</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="relative isolate overflow-hidden bg-slate-900">
+      <div class="banner-slider relative w-full overflow-hidden">
+        <div class="banner-slider-viewport relative min-h-[28rem] overflow-hidden md:min-h-banner-sm xl:min-h-banner-lg">
+          <div class="banner-slide absolute inset-0 z-10 w-full overflow-hidden opacity-100 visible pointer-events-auto transition-opacity duration-700 before:pointer-events-none before:absolute before:inset-0 before:z-[1] before:bg-gradient-to-r before:from-slate-950 before:via-slate-900/80 before:to-slate-900/30 before:content-['']">
+            <div class="absolute inset-0 overflow-hidden">
+              <img
+                src="./images/industrial-bearings-banner-image.webp"
+                width="1600"
+                height="760"
+                alt="Close-up view of industrial bearings"
+                class="banner-slide-image absolute inset-0 h-full w-full scale-100 object-cover"
+              >
+            </div>
+            <div class="relative z-10 mx-auto flex h-full max-w-7xl items-center px-4 pb-12 pt-24 md:px-6 md:pb-16 md:pt-32 xl:px-8 xl:pb-24 xl:pt-40">
+              <div class="w-full max-w-2xl text-white lg:max-w-3xl">
+                <div class="banner-content min-h-64 md:min-h-banner-content-sm xl:min-h-banner-content-lg">
+                  <h1 class="translate-y-8 text-2xl font-bold leading-tight opacity-0 md:text-4xl xl:text-6xl">
+                    <br class="hidden md:block"> High-Performance<br class="hidden md:block"> Industrial Bearings
+                  </h1>
+                  <p class="mt-4 max-w-xl translate-y-8 text-sm leading-relaxed text-slate-100 opacity-0 md:mt-5 md:text-base">
+                    Authorized distributors and leading stockists for global brands. Powering industries across Rajkot, Saurashtra, and beyond with 75,000+ ready-to-ship components.
+                  </p>
+                  <a href="#products" class="mt-6 inline-flex min-h-11 translate-y-8 items-center gap-2 bg-white px-5 py-3 text-sm font-bold text-sky-700 opacity-0 shadow transition-colors hover:bg-sky-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 md:mt-7 md:min-h-12 md:px-6">
+                    Learn More
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="banner-slide absolute inset-0 z-0 w-full overflow-hidden opacity-0 invisible pointer-events-none transition-opacity duration-700 before:pointer-events-none before:absolute before:inset-0 before:z-[1] before:bg-gradient-to-r before:from-slate-950 before:via-slate-900/80 before:to-slate-900/30 before:content-['']">
+            <div class="absolute inset-0 overflow-hidden">
+              <img
+                src="./images/bearing-banner-image.webp"
+                width="1600"
+                height="760"
+                alt="Industrial automation components in a factory setting"
+                class="banner-slide-image absolute inset-0 h-full w-full scale-100 object-cover"
+              >
+            </div>
+            <div class="relative z-10 mx-auto flex h-full max-w-7xl items-center px-4 pb-12 pt-24 md:px-6 md:pb-16 md:pt-32 xl:px-8 xl:pb-24 xl:pt-40">
+              <div class="w-full max-w-2xl text-white lg:max-w-3xl">
+                <div class="banner-content min-h-64 md:min-h-banner-content-sm xl:min-h-banner-content-lg">
+                  <h2 class="translate-y-8 text-2xl font-bold leading-tight opacity-0 md:text-4xl xl:text-6xl">
+                    Advanced Automation<br class="hidden md:block"> Products for Modern Engineering
+                  </h2>
+                  <p class="mt-4 max-w-xl translate-y-8 text-sm leading-relaxed text-slate-100 opacity-0 md:mt-5 md:text-base">
+                    High-accuracy linear motion and motion control components for CNC, robotics, and high-speed industrial applications.
+                  </p>
+                  <a href="#products" class="mt-6 inline-flex min-h-11 translate-y-8 items-center gap-2 bg-white px-5 py-3 text-sm font-bold text-sky-700 opacity-0 shadow transition-colors hover:bg-sky-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 md:mt-7 md:min-h-12 md:px-6">
+                    Learn More
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="banner-slide absolute inset-0 z-0 w-full overflow-hidden opacity-0 invisible pointer-events-none transition-opacity duration-700 before:pointer-events-none before:absolute before:inset-0 before:z-[1] before:bg-gradient-to-r before:from-slate-950 before:via-slate-900/80 before:to-slate-900/30 before:content-['']">
+            <div class="absolute inset-0 overflow-hidden">
+              <img
+                src="./images/lubricants-greases-image.webp"
+                width="1600"
+                height="760"
+                alt="Industrial lubricants and greases for heavy machinery"
+                class="banner-slide-image absolute inset-0 h-full w-full scale-100 object-cover"
+              >
+            </div>
+            <div class="relative z-10 mx-auto flex h-full max-w-7xl items-center px-4 pb-12 pt-24 md:px-6 md:pb-16 md:pt-32 xl:px-8 xl:pb-24 xl:pt-40">
+              <div class="w-full max-w-2xl text-white lg:max-w-3xl">
+                <div class="banner-content min-h-64 md:min-h-banner-content-sm xl:min-h-banner-content-lg">
+                  <h2 class="translate-y-8 text-2xl font-bold leading-tight opacity-0 md:text-4xl xl:text-6xl">
+                    Industrial Lubricants<br class="hidden md:block"> Built for Extreme Environments
+                  </h2>
+                  <p class="mt-4 max-w-xl translate-y-8 text-sm leading-relaxed text-slate-100 opacity-0 md:mt-5 md:text-base">
+                    Premium performance oils and greases engineered to extend equipment lifespan under high loads and temperatures.
+                  </p>
+                  <a href="#products" class="mt-6 inline-flex min-h-11 translate-y-8 items-center gap-2 bg-white px-5 py-3 text-sm font-bold text-sky-700 opacity-0 shadow transition-colors hover:bg-sky-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 md:mt-7 md:min-h-12 md:px-6">
+                    Learn More
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="absolute bottom-4 left-0 right-0 z-10 flex items-center justify-center gap-4 md:bottom-6 md:gap-6">
+          <button type="button" class="banner-slider-prev flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-white/85 transition-all duration-300 hover:-translate-x-0.5 hover:text-white focus:outline-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white/80 md:h-11 md:w-11" aria-label="Previous slide">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"/>
+            </svg>
+          </button>
+          <div class="banner-pagination flex items-center gap-2"></div>
+          <button type="button" class="banner-slider-next flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-white/85 transition-all duration-300 hover:translate-x-0.5 hover:text-white focus:outline-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white/80 md:h-11 md:w-11" aria-label="Next slide">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 18l6-6-6-6"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- In numbers -->
+    <section class="bg-sky-600 text-white" aria-labelledby="numbers-title">
+      <div class="mx-auto grid max-w-7xl grid-cols-2 gap-px bg-sky-500 md:grid-cols-3 lg:grid-cols-5">
+        <div class="col-span-2 flex items-center justify-center bg-sky-600 px-4 py-8 md:col-span-3 md:px-6 md:py-12 lg:col-span-1 lg:justify-start">
+          <h2 id="numbers-title" class="text-xl font-bold md:text-3xl">In numbers</h2>
+        </div>
+        <div class="bg-sky-600 px-3 py-5 text-center md:px-4 md:py-6"><p class="text-[0.65rem] md:text-xs">Established</p><p class="mt-1 text-3xl font-bold tabular-nums md:text-6xl">1992</p></div>
+        <div class="bg-sky-600 px-3 py-5 text-center md:px-4 md:py-6"><p class="text-[0.65rem] md:text-xs">Customer Base</p><p class="mt-1 text-3xl font-bold tabular-nums md:text-6xl">9000+</p></div>
+        <div class="bg-sky-600 px-3 py-5 text-center md:px-4 md:py-6"><p class="text-[0.65rem] md:text-xs">Product Range</p><p class="mt-1 text-3xl font-bold tabular-nums md:text-6xl">5000+</p></div>
+        <div class="bg-sky-600 px-3 py-5 text-center md:px-4 md:py-6"><p class="text-[0.65rem] md:text-xs">Channel Partners</p><p class="mt-1 text-3xl font-bold tabular-nums md:text-6xl">7</p></div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="bg-slate-100 py-10 md:py-14 lg:py-20">
+      <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8">
+        <div class="text-center">
+          <h2 class="text-xl font-bold text-sky-600 md:text-3xl lg:text-5xl">BRANDS Corporation</h2>
+
+          <p class="mt-2 text-xs text-slate-600 md:mt-3 md:text-sm">Your Single-Source Partner for Bearings, Automation, and Lubricants Since 1992.</p>
+        </div>
+
+        <div class="product-tabs mt-6 grid gap-2 md:mt-9 md:grid-cols-3 md:gap-3" role="tablist" aria-label="Product categories">
+          <button type="button" id="tab-bearings" class="product-tab flex min-h-12 cursor-pointer items-center justify-between bg-sky-600 px-4 text-left text-lg font-bold text-white shadow-sm transition-colors hover:bg-sky-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-700 focus-visible:ring-offset-2 md:min-h-14 md:px-5 md:text-2xl" role="tab" aria-selected="true" aria-controls="panel-bearings" data-tab="bearings">
+            Bearings
+            <span class="tab-arrow flex h-5 w-5 items-center justify-center rounded-full bg-white text-sky-600 md:h-6 md:w-6" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-arrow-down-short"
+                viewBox="0 0 16 16">
+                <path fill-rule="evenodd"
+                  d="M8 4a.5.5 0 0 1 .5.5v5.793l2.146-2.147a.5.5 0 0 1 .708.708l-3 3a.5.5 0 0 1-.708 0l-3-3a.5.5 0 1 1 .708-.708L7.5 10.293V4.5A.5.5 0 0 1 8 4" />
+              </svg>
+            </span>
+          </button>
+          <button type="button" id="tab-automation" class="product-tab flex min-h-12 cursor-pointer items-center justify-between bg-white px-4 text-left text-lg font-bold text-sky-600 transition-colors hover:bg-sky-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-600 focus-visible:ring-offset-2 md:min-h-14 md:px-5 md:text-2xl" role="tab" aria-selected="false" aria-controls="panel-automation" data-tab="automation">
+            Automation
+            <span class="tab-arrow hidden h-5 w-5 items-center justify-center rounded-full bg-white text-sky-600 md:h-6 md:w-6" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-arrow-down-short"
+                viewBox="0 0 16 16">
+                <path fill-rule="evenodd"
+                  d="M8 4a.5.5 0 0 1 .5.5v5.793l2.146-2.147a.5.5 0 0 1 .708.708l-3 3a.5.5 0 0 1-.708 0l-3-3a.5.5 0 1 1 .708-.708L7.5 10.293V4.5A.5.5 0 0 1 8 4" />
+              </svg>
+            </span>
+          </button>
+          <button type="button" id="tab-lubricants" class="product-tab flex min-h-12 cursor-pointer items-center justify-between bg-white px-4 text-left text-lg font-bold text-sky-600 transition-colors hover:bg-sky-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-600 focus-visible:ring-offset-2 md:min-h-14 md:px-5 md:text-2xl" role="tab" aria-selected="false" aria-controls="panel-lubricants" data-tab="lubricants">
+            Lubricants
+            <span class="tab-arrow hidden h-5 w-5 items-center justify-center rounded-full bg-white text-sky-600 md:h-6 md:w-6" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-arrow-down-short"
+                viewBox="0 0 16 16">
+                <path fill-rule="evenodd"
+                  d="M8 4a.5.5 0 0 1 .5.5v5.793l2.146-2.147a.5.5 0 0 1 .708.708l-3 3a.5.5 0 0 1-.708 0l-3-3a.5.5 0 1 1 .708-.708L7.5 10.293V4.5A.5.5 0 0 1 8 4" />
+              </svg>
+            </span>
+          </button>
+        </div>
+
+        <div class="product-tab-panels relative mt-5 md:mt-7">
+          <div id="panel-bearings" class="product-tab-panel relative z-10 opacity-100 visible pointer-events-auto transition-opacity duration-200" role="tabpanel" aria-labelledby="tab-bearings">
+            <div class="py-5 text-center">
+              <h3 class="text-xl font-bold text-slate-800">Wide Range of Bearings</h3>
+              <p class="mx-auto mt-2 max-w-3xl text-sm leading-relaxed text-slate-600">Access a massive inventory of over 75,000 types of bearings for various applications. We specialize in stocking odd and rare-sized bearings that others don’t, ensuring your machinery never stays idle.</p>
+            </div>
+            <div class="product-slider">
+              <div class="product-slider-viewport w-full overflow-hidden">
+                <div class="product-slider-track flex gap-4 will-change-transform transition-transform duration-400 ease-in-out md:gap-7">
+                  <article class="product-slider-item group box-border shrink-0 overflow-hidden bg-white shadow-sm transition-shadow hover:shadow-lg">
+                    <img src="./images/Bearings/ball-bearings.webp" width="720" height="420" alt="Ball bearing product" class="aspect-video w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105" loading="lazy">
+                    <h4 class="px-4 py-4 text-center text-base font-bold text-sky-600">Ball Bearings</h4>
+                  </article>
+                  <article class="product-slider-item group box-border shrink-0 overflow-hidden bg-white shadow-sm transition-shadow hover:shadow-lg">
+                    <img src="./images/Bearings/tapper-bearing-image.webp" width="720" height="420" alt="Tapered roller bearing product" class="aspect-video w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105" loading="lazy">
+                    <h4 class="px-4 py-4 text-center text-base font-bold text-sky-600">Tapered Roller Bearings</h4>
+                  </article>
+                  <article class="product-slider-item group box-border shrink-0 overflow-hidden bg-white shadow-sm transition-shadow hover:shadow-lg">
+                    <img src="./images/Bearings/spherical-roller-bearings.webp" width="720" height="420" alt="Spherical roller bearing product" class="aspect-video w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105" loading="lazy">
+                    <h4 class="px-4 py-4 text-center text-base font-bold text-sky-600">Spherical Roller Bearings</h4>
+                  </article>
+                  <article class="product-slider-item group box-border shrink-0 overflow-hidden bg-white shadow-sm transition-shadow hover:shadow-lg">
+                    <img src="./images/Bearings/needle-roller-bearing-image.webp" width="720" height="420" alt="Needle roller bearing product" class="aspect-video w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105" loading="lazy">
+                    <h4 class="px-4 py-4 text-center text-base font-bold text-sky-600">Needle Roller Bearings</h4>
+                  </article>
+                  <article class="product-slider-item group box-border shrink-0 overflow-hidden bg-white shadow-sm transition-shadow hover:shadow-lg">
+                    <img src="./images/Bearings/product-2.webp" width="720" height="420" alt="Cylindrical roller bearing product" class="aspect-video w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105" loading="lazy">
+                    <h4 class="px-4 py-4 text-center text-base font-bold text-sky-600">Cylindrical Roller Bearings</h4>
+                  </article>
+                </div>
+              </div>
+              <div class="mt-5 flex justify-end gap-2" aria-label="Product carousel controls">
+                <button type="button" class="product-slider-prev flex h-10 w-10 cursor-pointer items-center justify-center bg-sky-600 text-lg text-white transition-colors hover:bg-sky-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-600 disabled:cursor-not-allowed disabled:opacity-40 md:h-11 md:w-11" aria-label="Previous products">‹</button>
+                <button type="button" class="product-slider-next flex h-10 w-10 cursor-pointer items-center justify-center bg-sky-600 text-lg text-white transition-colors hover:bg-sky-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-600 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-40 md:h-11 md:w-11" aria-label="Next products">›</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-automation" class="product-tab-panel absolute inset-x-0 top-0 opacity-0 invisible pointer-events-none transition-opacity duration-200" role="tabpanel" aria-labelledby="tab-automation">
+            <div class="py-5 text-center">
+              <h3 class="text-xl font-bold text-slate-800">Automation Products</h3>
+              <p class="mx-auto mt-2 max-w-3xl text-sm leading-relaxed text-slate-600">High-accuracy linear motion and motion control components. We provide the technical precision required for CNC, robotics, and high-speed industrial applications.</p>
+            </div>
+            <div class="product-slider">
+              <div class="product-slider-viewport w-full overflow-hidden">
+                <div class="product-slider-track flex gap-4 will-change-transform transition-transform duration-400 ease-in-out md:gap-7">
+                  <article class="product-slider-item group box-border shrink-0 overflow-hidden bg-white shadow-sm transition-shadow hover:shadow-lg">
+                    <img src="./images/Automation%20/linear-guideway-new.webp" width="720" height="420" alt="Linear guideway product" class="aspect-video w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105" loading="lazy">
+                    <h4 class="px-4 py-4 text-center text-base font-bold text-sky-600">Linear Guideway</h4>
+                  </article>
+                  <article class="product-slider-item group box-border shrink-0 overflow-hidden bg-white shadow-sm transition-shadow hover:shadow-lg">
+                    <img src="./images/Automation%20/ball-screws&amp;support-units-image.webp" width="720" height="420" alt="Ball screws and support units" class="aspect-video w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105" loading="lazy">
+                    <h4 class="px-4 py-4 text-center text-base font-bold text-sky-600">Ball Screws &amp; Support Units</h4>
+                  </article>
+                  <article class="product-slider-item group box-border shrink-0 overflow-hidden bg-white shadow-sm transition-shadow hover:shadow-lg">
+                    <img src="./images/Automation%20/linear-blocks-linear-bushings-image.webp" width="720" height="420" alt="Linear blocks and linear bushings" class="aspect-video w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105" loading="lazy">
+                    <h4 class="px-4 py-4 text-center text-base font-bold text-sky-600">Linear Blocks &amp; Linear Bushings</h4>
+                  </article>
+                </div>
+              </div>
+              <div class="mt-5 flex justify-end gap-2" aria-label="Automation carousel controls">
+                <button type="button" class="product-slider-prev flex h-10 w-10 cursor-pointer items-center justify-center bg-sky-600 text-lg text-white transition-colors hover:bg-sky-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-600 disabled:cursor-not-allowed disabled:opacity-40 md:h-11 md:w-11" aria-label="Previous products">‹</button>
+                <button type="button" class="product-slider-next flex h-10 w-10 cursor-pointer items-center justify-center bg-sky-600 text-lg text-white transition-colors hover:bg-sky-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-600 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-40 md:h-11 md:w-11" aria-label="Next products">›</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-lubricants" class="product-tab-panel absolute inset-x-0 top-0 opacity-0 invisible pointer-events-none transition-opacity duration-200" role="tabpanel" aria-labelledby="tab-lubricants">
+            <div class="py-5 text-center">
+              <h3 class="text-xl font-bold text-slate-800">Industrial Lubricants</h3>
+              <p class="mx-auto mt-2 max-w-3xl text-sm leading-relaxed text-slate-600">Premium performance oils and greases designed for extreme environments. Extend the lifespan of your components with lubrication solutions engineered for high loads and temperatures.</p>
+            </div>
+            <div class="product-slider">
+              <div class="product-slider-viewport w-full overflow-hidden">
+                <div class="product-slider-track flex gap-4 will-change-transform transition-transform duration-400 ease-in-out md:gap-7">
+                  <article class="product-slider-item group box-border shrink-0 overflow-hidden bg-white shadow-sm transition-shadow hover:shadow-lg">
+                    <img src="./images/Lubricants/lubricants-image.webp" width="720" height="420" alt="Industrial lubricants" class="aspect-video w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105" loading="lazy">
+                    <h4 class="px-4 py-4 text-center text-base font-bold text-sky-600">Lubricants</h4>
+                  </article>
+                  <article class="product-slider-item group box-border shrink-0 overflow-hidden bg-white shadow-sm transition-shadow hover:shadow-lg">
+                    <img src="./images/Lubricants/industrial-lubricant.jpg" width="720" height="420" alt="Industrial lubricant oils" class="aspect-video w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105" loading="lazy">
+                    <h4 class="px-4 py-4 text-center text-base font-bold text-sky-600">Industrial Oils</h4>
+                  </article>
+                  <article class="product-slider-item group box-border shrink-0 overflow-hidden bg-white shadow-sm transition-shadow hover:shadow-lg">
+                    <img src="./images/Lubricants/b2b-MARCH-2016-may-pg-38-.jpg" width="720" height="420" alt="Specialty greases" class="aspect-video w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105" loading="lazy">
+                    <h4 class="px-4 py-4 text-center text-base font-bold text-sky-600">Greases</h4>
+                  </article>
+                </div>
+              </div>
+              <div class="mt-5 flex justify-end gap-2" aria-label="Lubricants carousel controls">
+                <button type="button" class="product-slider-prev flex h-10 w-10 cursor-pointer items-center justify-center bg-sky-600 text-lg text-white transition-colors hover:bg-sky-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-600 disabled:cursor-not-allowed disabled:opacity-40 md:h-11 md:w-11" aria-label="Previous products">‹</button>
+                <button type="button" class="product-slider-next flex h-10 w-10 cursor-pointer items-center justify-center bg-sky-600 text-lg text-white transition-colors hover:bg-sky-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-600 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-40 md:h-11 md:w-11" aria-label="Next products">›</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <!-- Manufacturing Services -->
+  <section class="bg-white py-10 md:py-14 lg:py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <p class="text-sm font-bold text-red-600">Manufacturing Services</p>
+      <h2 class="mt-3 max-w-3xl text-3xl font-bold leading-tight text-black sm:text-4xl">
+        Comprehensive Solutions, Unmatched Quality
+      </h2>
+      <p class="mt-4 max-w-3xl text-sm leading-relaxed text-gray-600 sm:text-base">
+        From raw material to finished components, we provide end-to-end manufacturing capabilities backed by strict
+        quality control. Our integrated processes ensure consistency, precision, and reliable delivery for OEM and
+        industrial partners.
+      </p>
+
+      <div class="mt-8 grid grid-cols-1 gap-3 md:mt-12 md:grid-cols-2 md:gap-4 lg:grid-cols-3">
+        <a href="#" class="group relative block min-h-72 overflow-hidden md:min-h-96">
+          <img src="./images/application/steel-industries.webp" alt="Molten metal being poured during investment casting"
+            class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105">
+          <span
+            class="absolute inset-0 bg-black/60 opacity-0 transition-opacity duration-300 ease-in-out group-hover:opacity-100"></span>
+          <span class="absolute left-0 top-0 z-10 px-6 pt-6">
+            <span class="block text-xl font-bold text-white">Investment Casting</span>
+            <span
+              class="mt-3 block h-1 w-12 origin-left scale-x-0 bg-red-600 transition-transform duration-300 ease-in-out group-hover:scale-x-100"></span>
+          </span>
+          <span
+            class="absolute bottom-6 left-6 z-10 h-1 w-12 bg-red-600 transition-opacity duration-300 ease-in-out group-hover:opacity-0"></span>
+          <span
+            class="absolute inset-x-0 bottom-0 z-10 translate-y-full px-6 pb-8 pt-4 text-white transition-transform duration-300 ease-in-out group-hover:translate-y-0">
+            <span class="block text-sm leading-relaxed">Investment casting produces complex, near-net-shape components
+              with excellent surface finish and dimensional accuracy for demanding industrial applications.</span>
+            <span class="mt-6 block text-sm font-bold">Read more</span>
+            <span class="mt-1 block h-0.5 w-16 bg-red-600"></span>
+          </span>
+          <span
+            class="absolute bottom-0 left-0 z-20 h-1 w-full origin-left scale-x-0 bg-red-600 transition-transform duration-600 ease-in-out group-hover:scale-x-100"></span>
+        </a>
+
+        <a href="#" class="group relative block min-h-72 overflow-hidden md:min-h-96">
+          <img src="./images/application/automotive-crankshaft-engine.jpg"
+            alt="Precision machining on a factory production floor"
+            class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105">
+          <span
+            class="absolute inset-0 bg-black/60 opacity-0 transition-opacity duration-300 ease-in-out group-hover:opacity-100"></span>
+          <span class="absolute left-0 top-0 z-10 px-6 pt-6">
+            <span class="block text-xl font-bold text-white">Precision Machining</span>
+            <span
+              class="mt-3 block h-1 w-12 origin-left scale-x-0 bg-red-600 transition-transform duration-300 ease-in-out group-hover:scale-x-100"></span>
+          </span>
+          <span
+            class="absolute bottom-6 left-6 z-10 h-1 w-12 bg-red-600 transition-opacity duration-300 ease-in-out group-hover:opacity-0"></span>
+          <span
+            class="absolute inset-x-0 bottom-0 z-10 translate-y-full px-6 pb-8 pt-4 text-white transition-transform duration-300 ease-in-out group-hover:translate-y-0">
+            <span class="block text-sm leading-relaxed">Our in-house precision machining enhances all our services,
+              ensuring tight tolerances, faster lead times, and superior quality. With seamless integration across
+              processes, we deliver high-performance components for every project.</span>
+            <span class="mt-6 block text-sm font-bold">Read more</span>
+            <span class="mt-1 block h-0.5 w-16 bg-red-600"></span>
+          </span>
+          <span
+            class="absolute bottom-0 left-0 z-20 h-1 w-full origin-left scale-x-0 bg-red-600 transition-transform duration-700 ease-in-out group-hover:scale-x-100"></span>
+        </a>
+
+        <a href="#" class="group relative block min-h-72 overflow-hidden md:col-span-2 md:min-h-96 lg:col-span-1">
+          <img src="./images/application/construction-crankshaft-concrete-saw-roadwork.jpg"
+            alt="Hot metal component processed as part of additional manufacturing services"
+            class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105">
+          <span
+            class="absolute inset-0 bg-black/60 opacity-0 transition-opacity duration-300 ease-in-out group-hover:opacity-100"></span>
+          <span class="absolute left-0 top-0 z-10 px-6 pt-6">
+            <span class="block text-xl font-bold text-white">Other Services</span>
+            <span
+              class="mt-3 block h-1 w-12 origin-left scale-x-0 bg-red-600 transition-transform duration-300 ease-in-out group-hover:scale-x-100"></span>
+          </span>
+          <span
+            class="absolute bottom-6 left-6 z-10 h-1 w-12 bg-red-600 transition-opacity duration-300 ease-in-out group-hover:opacity-0"></span>
+          <span
+            class="absolute inset-x-0 bottom-0 z-10 translate-y-full px-6 pb-8 pt-4 text-white transition-transform duration-300 ease-in-out group-hover:translate-y-0">
+            <span class="block text-sm leading-relaxed">Complementary finishing, inspection, and assembly services
+              complete the production cycle, giving customers a single-source partner for quality-critical
+              components.</span>
+            <span class="mt-6 block text-sm font-bold">Read more</span>
+            <span class="mt-1 block h-0.5 w-16 bg-red-600"></span>
+          </span>
+          <span
+            class="absolute bottom-0 left-0 z-20 h-1 w-full origin-left scale-x-0 bg-red-600 transition-transform duration-700 ease-in-out group-hover:scale-x-100"></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+    <!-- About Us -->
+    <section id="about" class="overflow-hidden bg-sky-600 text-white">
+      
+        <div class="max-w-7xl mx-auto lg:px-8">
+        <h2 class="px-4 pb-8 pt-14 text-3xl font-bold leading-tight sm:px-6 sm:text-4xl lg:text-6xl lg:px-8">Bearings,<br>Expertise, and Beyond</h2>
+        </div>
+        <div class="grid lg:grid-cols-2">
+          <img src="./images/Bearings/ball-bearings.webp" width="900" height="1050" alt="Detailed view of a precision roller bearing" class="h-full min-h-96 w-full object-cover" loading="lazy">
+          <div class="flex items-center px-4 py-12 sm:px-10 lg:px-14 lg:py-16">
+            <div class="max-w-xl">
+              <h3 class="text-3xl font-bold">About Us</h3>
+              <p class="mt-1 text-xl font-bold">3 Decades of Engineering Trust</p>
+              <p class="mt-4 text-sm leading-relaxed text-sky-50">Brands Corporation is China premium trading house and a trusted partner for Industrial Bearings, Advanced Automation, and High-Performance Lubricants. Established in 1992, we have spent over three decades building a legacy defined by technical expertise, reliability, and an unwavering commitment to customer success.</p>
+              <p class="mt-4 text-sm leading-relaxed text-sky-50">We don’t just supply components; we provide the critical links that keep your machinery moving. Our core strength lies in our unrivaled inventory—specializing in hard-to-find, odd-sized, and specialty items that are often unavailable anywhere else in the country.</p>
+              <h4 class="mt-5 text-lg font-bold">Our Integrated Solutions</h4>
+              <ul class="mt-2 space-y-2 text-sm leading-relaxed text-sky-50">
+                <li><strong class="text-white">• Precision Industrial Bearings:</strong> An extensive stock of 75,000+ types, from standard ball bearings to rare, high-capacity rollers.</li>
+                <li><strong class="text-white">• Advanced Automation Products:</strong> High-accuracy linear guides, ballscrews, and motion control systems for modern engineering.</li>
+                <li><strong class="text-white">• Industrial Lubricants &amp; Greases:</strong> Premium lubrication solutions engineered to maximize equipment lifespan.</li>
+              </ul>
+              <p class="mt-4 text-sm leading-relaxed text-sky-50">As authorized distributors and stockists for leading global brands, we deliver genuine, high-performance products backed by decades of technical guidance and proactive service.</p>
+              <a href="#contact" class="mt-6 inline-flex min-h-12 items-center gap-2 bg-white px-6 py-3 text-sm font-bold text-sky-700 transition-colors hover:bg-sky-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-sky-600">
+                About Us
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+    
+    </section>
+
+    <!-- industries We Serve -->
+    <section class="bg-white pt-14 sm:pt-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <section class="grid items-start gap-8 lg:grid-cols-2 lg:gap-16">
+            <div>
+              <p class="text-sm font-bold uppercase tracking-wide text-red-600">Industries We Serve</p>
+              <h2 class="mt-3 text-3xl font-bold leading-tight text-blue-900 sm:text-4xl lg:text-5xl">
+                Diverse Applications
+              </h2>
+            </div>
+            <div class="lg:border-l lg:border-red-600 lg:pl-12">
+              <p class="text-sm leading-relaxed text-slate-700 sm:text-base">
+                Our crankshafts are engineered to operate across a wide spectrum of industries where reliability, strength, and
+                stability are critical. From compressors and compact engines to marine propulsion systems and power generation
+                equipment, we deliver solutions tailored to demanding operational conditions. Whether you’re an OEM or aftermarket
+                supplier, our crankshafts are manufactured to meet precise specifications and consistent performance standards.
+              </p>
+              <a href="#industries"
+                class="mt-8 inline-flex items-center gap-3 text-blue-900 transition-colors hover:text-red-600">
+                <span class="flex h-10 w-10 items-center justify-center rounded-full bg-red-600 text-white" aria-hidden="true">
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </span>
+                <span class="text-sm font-bold uppercase tracking-wide">Industries</span>
+              </a>
+            </div>
+     
+        </section>
+        </div>
+    </section>
+
+    <!-- Application We Serve -->
+    <section class="bg-white py-14 sm:py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+  
+        <div class="grid grid-cols-1 gap-3 md:grid-cols-2 md:gap-4 lg:aspect-video lg:grid-cols-3">
+          <div class="flex min-h-80 flex-col gap-3 md:min-h-96 md:gap-4 lg:h-full lg:min-h-0">
+            <a href="#" class="group relative block min-h-48 flex-1 overflow-hidden md:min-h-56 lg:min-h-0">
+              <img src="./images/application/compressor-image.jpg" alt="Blue industrial air compressor in a workshop" class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105">
+              <span class="absolute inset-x-0 top-0 z-10 bg-gradient-to-b from-black/50 to-transparent px-5 pb-16 pt-4 text-lg font-bold text-white">Compressors</span>
+            </a>
+            <a href="#" class="group relative block min-h-48 flex-1 overflow-hidden md:min-h-56 lg:min-h-0">
+              <img src="./images/application/marine-crankshaft-outboard-engine-boat.jpg" alt="Close-up of a black marine outboard boat engine" class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105">
+              <span class="absolute inset-x-0 top-0 z-10 bg-gradient-to-b from-black/50 to-transparent px-5 pb-16 pt-4 text-lg font-bold text-white">Marine</span>
+            </a>
+          </div>
+          <div class="flex min-h-80 flex-col gap-3 md:min-h-96 md:gap-4 lg:h-full lg:min-h-0">
+            <a href="#" class="group relative block min-h-48 flex-1 overflow-hidden md:min-h-56 lg:min-h-0">
+              <img src="./images/application/automotive-crankshaft-engine.jpg" alt="Mechanic inspecting a car engine in an automotive workshop" class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105">
+              <span class="absolute inset-x-0 top-0 z-10 bg-gradient-to-b from-black/50 to-transparent px-5 pb-16 pt-4 text-lg font-bold text-white">Automotive</span>
+            </a>
+            <a href="#" class="group relative block min-h-48 flex-1 overflow-hidden md:min-h-56 lg:min-h-0">
+              <img src="./images/application/steel-industries.webp" alt="Industrial oil and gas pipes with valves and pressure gauges" class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105">
+              <span class="absolute inset-x-0 top-0 z-10 bg-gradient-to-b from-black/50 to-transparent px-5 pb-16 pt-4 text-lg font-bold text-white">Oil &amp; Gas</span>
+            </a>
+            <a href="#" class="group relative block min-h-48 flex-1 overflow-hidden md:min-h-56 lg:min-h-0">
+              <img src="./images/application/construction-crankshaft-concrete-saw-roadwork.jpg" alt="Construction worker operating a concrete floor saw on asphalt" class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105">
+              <span class="absolute inset-x-0 top-0 z-10 bg-gradient-to-b from-black/50 to-transparent px-5 pb-16 pt-4 text-lg font-bold text-white">Construction</span>
+            </a>
+          </div>
+          <div class="flex min-h-80 flex-col gap-3 md:col-span-2 md:min-h-96 md:gap-4 lg:col-span-1 lg:h-full lg:min-h-0">
+            <a href="#" class="group relative block min-h-48 flex-1 overflow-hidden md:min-h-56 lg:min-h-0">
+              <img src="./images/application/lawn-mower-crankshaft-garden-maintenance.jpg" alt="Red lawn mower on grass for agriculture and outdoor power equipment" class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105">
+              <span class="absolute inset-x-0 top-0 z-10 bg-gradient-to-b from-black/50 to-transparent px-5 pb-16 pt-4 text-lg font-bold text-white">Agriculture &amp; Outdoor Power Equipment</span>
+            </a>
+            <a href="#" class="group relative block min-h-48 flex-1 overflow-hidden md:min-h-56 lg:min-h-0">
+              <img src="./images/application/power-generator-crankshaft-engine.jpg" alt="Outdoor industrial power generator behind safety railing" class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105">
+              <span class="absolute inset-x-0 top-0 z-10 bg-gradient-to-b from-black/50 to-transparent px-5 pb-16 pt-4 text-lg font-bold text-white">Power Generation</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brands -->
+
+    <section id="brands" class="bg-sky-100 py-10 sm:py-14" aria-labelledby="brands-title">
+      <div class="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+        <h2 id="brands-title" class="text-xl font-bold text-sky-600 sm:text-2xl">Partnering with Global Leaders to Deliver
+      </h2>
+        <div class="mt-9 grid grid-cols-2 items-center gap-7 text-center sm:grid-cols-4 lg:grid-cols-7">
+          <span class="text-3xl font-black tracking-tight text-rose-600">FAG</span>
+          <span class="text-2xl font-black text-emerald-700">INA</span>
+          <span class="text-3xl font-black tracking-widest text-sky-700">SKF</span>
+          <span class="text-2xl font-black text-red-700">F&amp;T</span>
+          <span class="bg-indigo-900 px-3 py-1 text-2xl font-black text-white">ARB</span>
+          <span class="text-2xl font-black text-red-800">NIBC</span>
+          <span class="col-span-2 text-3xl font-black text-slate-500 sm:col-span-1">NRB</span>
+        </div>
+      </div>
+    </section>
+    
+  </main>
+
+  <!-- Footer -->
+  <footer  class="bg-zinc-900 text-zinc-300 pt-10">
+
+
+    <div class="mx-auto  grid max-w-7xl gap-10 px-4 pb-12 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:px-8">
+      <div>
+        <div class="flex items-center gap-2 text-white">
+          <span><span class="block text-2xl font-black italic tracking-tight">Brands</span><span class="block text-center text-xs font-bold">CORPORATION</span></span>
+          <span class="grid grid-cols-3 gap-1" aria-hidden="true"><span class="h-2 w-2 rounded-full bg-white"></span><span class="h-2 w-2 rounded-full bg-white"></span><span class="h-2 w-2 rounded-full bg-white"></span><span class="h-2 w-2 rounded-full bg-white"></span><span class="h-2 w-2 rounded-full bg-white"></span><span class="h-2 w-2 rounded-full bg-white"></span></span>
+        </div>
+      </div>
+      <div>
+        <h2 class="text-lg font-bold text-white">Brands Corporation</h2>
+        <address class="mt-4 space-y-3 text-sm not-italic leading-relaxed text-zinc-400">
+          <p>Gondal Road, Opp. Bombay Petrol Pump,<br>Rajkot - 360 002, Gujarat, India</p>
+          <p>Phone : +91 96623 63336<br>Phone : +91 281 2363336<br>Phone : +91 281 2373679</p>
+          <p><strong class="text-zinc-300">Email :</strong> info@bnandcorpor.in</p>
+        </address>
+      </div>
+      <div>
+        <h2 class="text-lg font-bold text-white">Quick Links</h2>
+        <ul class="mt-4 space-y-2 text-sm text-zinc-400">
+          <li><a href="#" class="hover:text-white hover:underline">Home</a></li><li><a href="#about" class="hover:text-white hover:underline">About Us</a></li><li><a href="#brands" class="hover:text-white hover:underline">Brands We Serve</a></li><li><a href="#industries" class="hover:text-white hover:underline">Industries Served</a></li><li><a href="#" class="hover:text-white hover:underline">Certificates</a></li><li><a href="#" class="hover:text-white hover:underline">Careers</a></li><li><a href="#contact" class="hover:text-white hover:underline">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="text-lg font-bold text-white">Products</h2>
+        <ul class="mt-4 space-y-2 text-sm text-zinc-400">
+          <li><a href="#products" class="hover:text-white hover:underline">Bearings</a></li><li><a href="#products" class="hover:text-white hover:underline">Automation</a></li><li><a href="#products" class="hover:text-white hover:underline">Lubricants</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-zinc-800">
+      <div class="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-5 text-xs text-zinc-500 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+        <p>© 2026 Brands Corporation. All Rights Reserved.</p>
+        <p>Website by My Dear Expert</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>
+    (function ($) {
+      var SLIDE_ACTIVE = "opacity-100 visible pointer-events-auto z-10";
+      var SLIDE_INACTIVE = "opacity-0 invisible pointer-events-none z-0";
+      var BULLET_ACTIVE = "bg-white scale-110";
+      var BULLET_INACTIVE = "bg-white/40 scale-100";
+      var CONTENT_ANIM = "animate-banner-content-up";
+      var CONTENT_RESET = "opacity-0 translate-y-8";
+      var CONTENT_DELAYS = ["delay-200", "delay-500", "delay-700"];
+
+      function BannerSlider(element, options) {
+        this.$el = $(element);
+        this.options = $.extend({}, $.fn.bannerSlider.defaults, options);
+        this.index = 0;
+        this.timer = null;
+        this.touchStartX = 0;
+        this.touchDeltaX = 0;
+        this.init();
+      }
+
+      BannerSlider.prototype.init = function () {
+        this.$viewport = this.$el.find(".banner-slider-viewport").first();
+        this.$slides = this.$el.find(".banner-slide");
+        this.$prev = this.$el.find(".banner-slider-prev").first();
+        this.$next = this.$el.find(".banner-slider-next").first();
+        this.$pagination = this.$el.find(".banner-pagination").first();
+        this.total = this.$slides.length;
+        this.buildPagination();
+        this.bind();
+        this.goTo(0, true);
+        this.start();
+      };
+
+      BannerSlider.prototype.buildPagination = function () {
+        var self = this;
+        this.$pagination.empty();
+        this.$slides.each(function (i) {
+          var $bullet = $("<button>", {
+            type: "button",
+            class: "banner-pagination-bullet h-2.5 w-2.5 cursor-pointer rounded-full border-0 p-0 transition-all duration-300 " + BULLET_INACTIVE,
+            "aria-label": "Go to slide " + (i + 1)
+          });
+          $bullet.on("click.bannerSlider", function () {
+            self.goTo(i);
+            self.restart();
+          });
+          self.$pagination.append($bullet);
+        });
+        this.$bullets = this.$pagination.find(".banner-pagination-bullet");
+      };
+
+      BannerSlider.prototype.bind = function () {
+        var self = this;
+
+        this.$prev.on("click.bannerSlider", function (event) {
+          event.preventDefault();
+          self.prev();
+        });
+
+        this.$next.on("click.bannerSlider", function (event) {
+          event.preventDefault();
+          self.next();
+        });
+
+        this.$el.on("mouseenter.bannerSlider", function () {
+          if (self.options.pauseOnHover) {
+            self.stop();
+          }
+        });
+
+        this.$el.on("mouseleave.bannerSlider", function () {
+          if (self.options.pauseOnHover) {
+            self.start();
+          }
+        });
+
+        this.$viewport.on("touchstart.bannerSlider", function (event) {
+          var touch = event.originalEvent.touches[0];
+          self.touchStartX = touch.clientX;
+          self.touchDeltaX = 0;
+          self.stop();
+        });
+
+        this.$viewport.on("touchmove.bannerSlider", function (event) {
+          var touch = event.originalEvent.touches[0];
+          self.touchDeltaX = touch.clientX - self.touchStartX;
+        });
+
+        this.$viewport.on("touchend.bannerSlider", function () {
+          if (Math.abs(self.touchDeltaX) > 50) {
+            if (self.touchDeltaX < 0) {
+              self.next();
+            } else {
+              self.prev();
+            }
+          }
+          self.start();
+        });
+      };
+
+      BannerSlider.prototype.playAnimation = function ($slide) {
+        this.$slides.each(function () {
+          var $contentChildren = $(this).find(".banner-content > *");
+          $contentChildren.removeClass(CONTENT_ANIM + " " + CONTENT_DELAYS.join(" ") + " opacity-100 translate-y-0").addClass(CONTENT_RESET);
+          $(this).find(".banner-slide-image").removeClass("animate-banner-image-zoom");
+        });
+
+        window.requestAnimationFrame(function () {
+          $slide.find(".banner-content > *").each(function (index) {
+            var $child = $(this);
+            $child.removeClass(CONTENT_RESET);
+            if (CONTENT_DELAYS[index]) {
+              $child.addClass(CONTENT_ANIM + " " + CONTENT_DELAYS[index]);
+            } else {
+              $child.addClass(CONTENT_ANIM);
+            }
+          });
+          $slide.find(".banner-slide-image").addClass("animate-banner-image-zoom");
+        });
+      };
+
+      BannerSlider.prototype.goTo = function (index, immediate) {
+        if (!this.total) {
+          return;
+        }
+
+        this.index = ((index % this.total) + this.total) % this.total;
+        var $active = this.$slides.eq(this.index);
+
+        this.$slides.removeClass(SLIDE_ACTIVE).addClass(SLIDE_INACTIVE);
+        $active.removeClass(SLIDE_INACTIVE).addClass(SLIDE_ACTIVE);
+        this.$bullets.removeClass(BULLET_ACTIVE).addClass(BULLET_INACTIVE).eq(this.index).removeClass(BULLET_INACTIVE).addClass(BULLET_ACTIVE);
+        this.playAnimation($active);
+      };
+
+      BannerSlider.prototype.next = function () {
+        this.goTo(this.index + 1);
+        this.restart();
+      };
+
+      BannerSlider.prototype.prev = function () {
+        this.goTo(this.index - 1);
+        this.restart();
+      };
+
+      BannerSlider.prototype.start = function () {
+        var self = this;
+        this.stop();
+        if (!this.options.autoplay || this.total < 2) {
+          return;
+        }
+        this.timer = window.setInterval(function () {
+          self.goTo(self.index + 1);
+        }, this.options.delay);
+      };
+
+      BannerSlider.prototype.stop = function () {
+        if (this.timer) {
+          window.clearInterval(this.timer);
+          this.timer = null;
+        }
+      };
+
+      BannerSlider.prototype.restart = function () {
+        this.start();
+      };
+
+      $.fn.bannerSlider = function (options) {
+        return this.each(function () {
+          var $this = $(this);
+          var instance = $this.data("bannerSlider");
+          if (!instance) {
+            instance = new BannerSlider(this, options);
+            $this.data("bannerSlider", instance);
+          }
+        });
+      };
+
+      $.fn.bannerSlider.defaults = {
+        autoplay: true,
+        delay: 5000,
+        pauseOnHover: true
+      };
+    })(jQuery);
+
+    (function ($) {
+      function ProductSlider(element, options) {
+        this.$el = $(element);
+        this.options = $.extend({}, $.fn.productSlider.defaults, options);
+        this.currentX = 0;
+        this.resizeTimer = null;
+        this.init();
+      }
+
+      ProductSlider.prototype.init = function () {
+        this.$viewport = this.$el.find(".product-slider-viewport").first();
+        this.$track = this.$el.find(".product-slider-track").first();
+        this.$items = this.$el.find(".product-slider-item");
+        this.$prev = this.$el.find(".product-slider-prev").first();
+        this.$next = this.$el.find(".product-slider-next").first();
+        this.bind();
+        this.refresh();
+      };
+
+      ProductSlider.prototype.bind = function () {
+        var self = this;
+
+        this.$prev.on("click.productSlider", function (event) {
+          event.preventDefault();
+          self.prev();
+        });
+
+        this.$next.on("click.productSlider", function (event) {
+          event.preventDefault();
+          self.next();
+        });
+
+        $(window).on("resize.productSlider", function () {
+          clearTimeout(self.resizeTimer);
+          self.resizeTimer = setTimeout(function () {
+            self.refresh();
+          }, 120);
+        });
+      };
+
+      ProductSlider.prototype.getVisibleCount = function () {
+        if (window.matchMedia("(min-width: 1024px)").matches) {
+          return 3;
+        }
+        if (window.matchMedia("(min-width: 768px)").matches) {
+          return 2;
+        }
+        return 1;
+      };
+
+      ProductSlider.prototype.getGap = function () {
+        var style = window.getComputedStyle(this.$track[0]);
+        var gap = parseFloat(style.columnGap || style.gap);
+        return isNaN(gap) ? 0 : gap;
+      };
+
+      ProductSlider.prototype.getStep = function () {
+        var $item = this.$items.first();
+        if (!$item.length) {
+          return 0;
+        }
+        return $item.outerWidth() + this.getGap();
+      };
+
+      ProductSlider.prototype.getMaxTranslate = function () {
+        var viewportWidth = this.$viewport.innerWidth();
+        var trackWidth = this.$track[0] ? this.$track[0].scrollWidth : 0;
+        return Math.max(0, trackWidth - viewportWidth);
+      };
+
+      ProductSlider.prototype.updateItemWidths = function () {
+        var viewportWidth = this.$viewport.innerWidth();
+        if (!viewportWidth) {
+          return false;
+        }
+
+        var gap = this.getGap();
+        var visible = Math.min(this.getVisibleCount(), this.$items.length || 1);
+        var itemWidth = (viewportWidth - gap * (visible - 1)) / visible;
+        this.$items.css({
+          width: itemWidth + "px",
+          maxWidth: itemWidth + "px"
+        });
+        return true;
+      };
+
+      ProductSlider.prototype.apply = function (immediate) {
+        var maxTranslate = this.getMaxTranslate();
+        this.currentX = Math.min(0, Math.max(-maxTranslate, this.currentX));
+
+        if (immediate) {
+          this.$track.css("transition", "none");
+        }
+
+        this.$track.css("transform", "translateX(" + this.currentX + "px)");
+        this.updateButtons(maxTranslate);
+
+        if (immediate) {
+          this.$track[0].offsetHeight;
+          this.$track.css("transition", "");
+        }
+      };
+
+      ProductSlider.prototype.updateButtons = function (maxTranslate) {
+        if (typeof maxTranslate === "undefined") {
+          maxTranslate = this.getMaxTranslate();
+        }
+
+        var atStart = this.currentX >= 0;
+        var atEnd = maxTranslate <= 0 || this.currentX <= -maxTranslate;
+
+        this.$prev.prop("disabled", atStart);
+        this.$next.prop("disabled", atEnd);
+      };
+
+      ProductSlider.prototype.next = function () {
+        if (this.$next.prop("disabled")) {
+          return;
+        }
+        this.currentX -= this.getStep();
+        this.apply();
+      };
+
+      ProductSlider.prototype.prev = function () {
+        if (this.$prev.prop("disabled")) {
+          return;
+        }
+        this.currentX += this.getStep();
+        this.apply();
+      };
+
+      ProductSlider.prototype.refresh = function () {
+        if (!this.updateItemWidths()) {
+          return;
+        }
+        this.apply(true);
+      };
+
+      $.fn.productSlider = function (options) {
+        return this.each(function () {
+          var $this = $(this);
+          var instance = $this.data("productSlider");
+          if (!instance) {
+            instance = new ProductSlider(this, options);
+            $this.data("productSlider", instance);
+          } else if (options === "refresh") {
+            instance.refresh();
+          }
+        });
+      };
+
+      $.fn.productSlider.defaults = {};
+    })(jQuery);
+
+    (function ($) {
+      function ProductTabs(element) {
+        this.$el = $(element);
+        this.$tabs = this.$el.find(".product-tab");
+        this.$panels = this.$el.find(".product-tab-panel");
+        this.tabActive = "bg-sky-600 text-white hover:bg-sky-700 shadow-sm";
+        this.tabInactive = "bg-white text-sky-600 hover:bg-sky-50";
+        this.panelActive = "relative z-10 opacity-100 visible pointer-events-auto";
+        this.panelInactive = "absolute inset-x-0 top-0 opacity-0 invisible pointer-events-none";
+        this.init();
+      }
+
+      ProductTabs.prototype.init = function () {
+        this.bind();
+        this.refreshPanelSlider(this.$panels.filter("[aria-labelledby='tab-bearings']"));
+      };
+
+      ProductTabs.prototype.bind = function () {
+        var self = this;
+
+        this.$tabs.on("click.productTabs", function (event) {
+          event.preventDefault();
+
+          var $tab = $(this);
+          if ($tab.attr("aria-selected") === "true") {
+            return;
+          }
+
+          var target = $tab.attr("aria-controls");
+          var $nextPanel = $("#" + target);
+
+          self.setActiveTab($tab);
+          self.setActivePanel($nextPanel);
+          self.refreshPanelSlider($nextPanel);
+        });
+      };
+
+      ProductTabs.prototype.setActiveTab = function ($tab) {
+        var self = this;
+
+        this.$tabs.each(function () {
+          var $current = $(this);
+          var $arrow = $current.find(".tab-arrow");
+          if ($current.is($tab)) {
+            $current.removeClass(self.tabInactive).addClass(self.tabActive).attr("aria-selected", "true");
+            $arrow.removeClass("hidden").addClass("flex");
+          } else {
+            $current.removeClass(self.tabActive).addClass(self.tabInactive).attr("aria-selected", "false");
+            $arrow.removeClass("flex").addClass("hidden");
+          }
+        });
+      };
+
+      ProductTabs.prototype.setActivePanel = function ($panel) {
+        this.$panels.removeClass(this.panelActive).addClass(this.panelInactive);
+        $panel.removeClass(this.panelInactive).addClass(this.panelActive);
+      };
+
+      ProductTabs.prototype.refreshPanelSlider = function ($panel) {
+        $panel.find(".product-slider").each(function () {
+          var instance = $(this).data("productSlider");
+          if (instance) {
+            instance.refresh();
+          }
+        });
+      };
+
+      $.fn.productTabs = function () {
+        return this.each(function () {
+          var $this = $(this);
+          if (!$this.data("productTabs")) {
+            $this.data("productTabs", new ProductTabs(this));
+          }
+        });
+      };
+    })(jQuery);
+
+    (function ($) {
+      function updateHeaderScroll($header) {
+        if ($(window).scrollTop() > 50) {
+          $header.addClass("header-scrolled");
+        } else {
+          $header.removeClass("header-scrolled");
+        }
+      }
+
+      $.fn.headerScroll = function () {
+        return this.each(function () {
+          var $header = $(this);
+          $(window).on("scroll.headerScroll", function () {
+            updateHeaderScroll($header);
+          });
+          updateHeaderScroll($header);
+        });
+      };
+    })(jQuery);
+
+    $(function () {
+      $("header.site-header").headerScroll();
+      $(".banner-slider").bannerSlider();
+      $(".product-slider").productSlider();
+      $("#products").productTabs();
+    });
+  </script>
+</body>
+</html>
