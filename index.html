@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A curated gallery of website design explorations in this project.">
+  <meta name="color-scheme" content="light">
+  <title>Website Design Gallery</title>
+  <style>
+    :root {
+      --blue: #0066cc;
+      --blue-dark: #0055b3;
+      --blue-on-dark: #2997ff;
+      --ink: #1d1d1f;
+      --muted: #6e6e73;
+      --canvas: #ffffff;
+      --parchment: #f5f5f7;
+      --dark: #000000;
+      --hairline: #d2d2d7;
+      --content: 980px;
+      --wide: 1200px;
+      --ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--parchment);
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      overflow-x: hidden;
+      color: var(--ink);
+      background: var(--canvas);
+      font-family: "SF Pro Text", "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 17px;
+      line-height: 1.47;
+      letter-spacing: -0.022em;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .skip-link {
+      position: fixed;
+      z-index: 100;
+      top: 8px;
+      left: 12px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      color: #fff;
+      background: var(--blue);
+      transform: translateY(-140%);
+      transition: transform 180ms var(--ease);
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .global-nav {
+      position: absolute;
+      z-index: 20;
+      top: 0;
+      right: 0;
+      left: 0;
+      height: 52px;
+      color: rgba(255, 255, 255, 0.82);
+      background: rgba(0, 0, 0, 0.72);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      backdrop-filter: saturate(180%) blur(20px);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: min(calc(100% - 48px), var(--wide));
+      height: 100%;
+      margin: 0 auto;
+      font-size: 12px;
+      letter-spacing: -0.01em;
+    }
+
+    .nav-brand {
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      color: rgba(255, 255, 255, 0.78);
+      transition: color 180ms var(--ease);
+    }
+
+    .nav-link:hover {
+      color: #fff;
+    }
+
+    .hero {
+      display: grid;
+      min-height: min(820px, 100svh);
+      padding: 132px 24px 96px;
+      place-items: center;
+      color: #fff;
+      background: var(--dark);
+      text-align: center;
+    }
+
+    .hero-content {
+      width: min(100%, 820px);
+    }
+
+    .eyebrow {
+      margin: 0 0 18px;
+      color: #a1a1a6;
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.24;
+    }
+
+    .hero h1 {
+      max-width: 780px;
+      margin: 0 auto;
+      font-family: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: clamp(48px, 7vw, 80px);
+      font-weight: 600;
+      line-height: 1.02;
+      letter-spacing: -0.045em;
+    }
+
+    .hero-copy {
+      max-width: 600px;
+      margin: 28px auto 0;
+      color: #d2d2d7;
+      font-family: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: clamp(21px, 2.2vw, 28px);
+      font-weight: 400;
+      line-height: 1.25;
+      letter-spacing: -0.012em;
+    }
+
+    .hero-action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      margin-top: 36px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      color: #fff;
+      background: var(--blue);
+      font-size: 17px;
+      line-height: 1.24;
+      transition: background-color 180ms var(--ease), transform 180ms var(--ease);
+      touch-action: manipulation;
+    }
+
+    .hero-action:hover {
+      background: #0077ed;
+    }
+
+    .hero-action:active {
+      transform: scale(0.95);
+    }
+
+    .gallery-intro {
+      padding: 112px 24px 88px;
+      background: var(--parchment);
+      text-align: center;
+    }
+
+    .gallery-intro-inner {
+      width: min(100%, var(--content));
+      margin: 0 auto;
+    }
+
+    .section-kicker {
+      margin: 0 0 14px;
+      color: var(--blue);
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.24;
+    }
+
+    .gallery-intro h2 {
+      max-width: 780px;
+      margin: 0 auto;
+      font-family: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: clamp(36px, 5vw, 56px);
+      font-weight: 600;
+      line-height: 1.07;
+      letter-spacing: -0.035em;
+    }
+
+    .gallery-intro p:last-child {
+      max-width: 650px;
+      margin: 24px auto 0;
+      color: var(--muted);
+      font-size: 19px;
+      line-height: 1.5;
+    }
+
+    .collection {
+      background: var(--canvas);
+    }
+
+    .group {
+      padding: 88px 24px 96px;
+    }
+
+    .group:nth-child(even) {
+      background: var(--parchment);
+    }
+
+    .group-inner {
+      width: min(100%, var(--content));
+      margin: 0 auto;
+    }
+
+    .group-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .group-heading h3 {
+      margin: 0;
+      font-family: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: clamp(32px, 4vw, 40px);
+      font-weight: 600;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+    }
+
+    .group-count {
+      flex: none;
+      color: var(--muted);
+      font-size: 14px;
+      letter-spacing: -0.01em;
+    }
+
+    .page-list {
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--hairline);
+      list-style: none;
+    }
+
+    .page-item {
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .page-link {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(180px, 0.6fr) auto;
+      align-items: center;
+      min-height: 104px;
+      gap: 32px;
+      padding: 18px 4px;
+      transition: opacity 200ms var(--ease), transform 200ms var(--ease);
+      touch-action: manipulation;
+    }
+
+    .page-title {
+      min-width: 0;
+      font-family: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .page-file {
+      min-width: 0;
+      overflow-wrap: anywhere;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.43;
+      letter-spacing: -0.01em;
+    }
+
+    .view-page {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      gap: 8px;
+      color: var(--blue);
+      font-size: 17px;
+      white-space: nowrap;
+    }
+
+    .arrow {
+      width: 16px;
+      height: 16px;
+      transition: transform 200ms var(--ease);
+    }
+
+    .page-link:hover {
+      opacity: 0.72;
+      transform: translateX(4px);
+    }
+
+    .page-link:hover .arrow {
+      transform: translateX(3px);
+    }
+
+    .page-link:active {
+      transform: scale(0.99);
+    }
+
+    :focus-visible {
+      outline: 2px solid #0071e3;
+      outline-offset: 4px;
+    }
+
+    .page-link:focus-visible {
+      border-radius: 8px;
+    }
+
+    footer {
+      padding: 64px 24px;
+      color: #515154;
+      background: var(--parchment);
+      font-size: 12px;
+      line-height: 1.5;
+      letter-spacing: -0.01em;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      width: min(100%, var(--content));
+      margin: 0 auto;
+      padding-top: 18px;
+      border-top: 1px solid var(--hairline);
+      gap: 24px;
+    }
+
+    footer p {
+      margin: 0;
+    }
+
+    @media (max-width: 735px) {
+      .nav-inner {
+        width: calc(100% - 32px);
+      }
+
+      .hero {
+        min-height: 700px;
+        padding: 112px 20px 72px;
+      }
+
+      .hero h1 {
+        font-size: clamp(42px, 13vw, 64px);
+      }
+
+      .gallery-intro {
+        padding: 80px 20px 64px;
+      }
+
+      .group {
+        padding: 64px 20px 72px;
+      }
+
+      .group-heading {
+        margin-bottom: 24px;
+      }
+
+      .page-link {
+        grid-template-columns: minmax(0, 1fr) auto;
+        min-height: 112px;
+        gap: 12px 20px;
+        padding: 20px 2px;
+      }
+
+      .page-title {
+        font-size: 21px;
+      }
+
+      .page-file {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        padding-right: 8px;
+      }
+
+      .view-page {
+        grid-column: 2;
+        grid-row: 1;
+        font-size: 0;
+      }
+
+      .view-page .arrow {
+        width: 20px;
+        height: 20px;
+      }
+
+      .footer-inner {
+        display: block;
+      }
+
+      .footer-inner p + p {
+        margin-top: 8px;
+      }
+    }
+
+    @media (max-width: 419px) {
+      .hero {
+        min-height: 620px;
+      }
+
+      .hero h1 {
+        font-size: 42px;
+      }
+
+      .hero-copy {
+        font-size: 21px;
+      }
+
+      .gallery-intro h2 {
+        font-size: 34px;
+      }
+
+      .group-heading {
+        align-items: flex-end;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#gallery">Skip to gallery</a>
+
+  <header class="global-nav" aria-label="Site header">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#top" aria-label="Website Design Gallery home">Design Gallery</a>
+      <a class="nav-link" href="#gallery">12 pages</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-content">
+        <p class="eyebrow">One project. Twelve perspectives.</p>
+        <h1 id="page-title">Website Design Gallery</h1>
+        <p class="hero-copy">A focused collection of distinct website design explorations, gathered in one place.</p>
+        <a class="hero-action" href="#gallery">Explore the gallery</a>
+      </div>
+    </section>
+
+    <section class="gallery-intro" id="gallery" aria-labelledby="gallery-title">
+      <div class="gallery-intro-inner">
+        <p class="section-kicker">The collection</p>
+        <h2 id="gallery-title">Different visual languages. One simple way in.</h2>
+        <p>Select any page below to open the original design directly. Every destination remains an independent, standalone experience.</p>
+      </div>
+    </section>
+
+    <div class="collection">
+      <section class="group" aria-labelledby="apple-heading">
+        <div class="group-inner">
+          <div class="group-heading">
+            <h3 id="apple-heading">Apple</h3>
+            <span class="group-count">2 pages</span>
+          </div>
+          <ul class="page-list">
+            <li class="page-item">
+              <a class="page-link" href="./apple.landing.page.html">
+                <span class="page-title">Apple Landing Page</span>
+                <span class="page-file">apple.landing.page.html</span>
+                <span class="view-page">View page
+                  <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>
+                </span>
+              </a>
+            </li>
+            <li class="page-item">
+              <a class="page-link" href="./apple.landing.page_1.html">
+                <span class="page-title">Apple Landing Page · Variant 1</span>
+                <span class="page-file">apple.landing.page_1.html</span>
+                <span class="view-page">View page
+                  <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="group" aria-labelledby="nike-heading">
+        <div class="group-inner">
+          <div class="group-heading">
+            <h3 id="nike-heading">Nike</h3>
+            <span class="group-count">1 page</span>
+          </div>
+          <ul class="page-list">
+            <li class="page-item">
+              <a class="page-link" href="./nike.landing.page.html">
+                <span class="page-title">Nike Landing Page</span>
+                <span class="page-file">nike.landing.page.html</span>
+                <span class="view-page">View page
+                  <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="group" aria-labelledby="shopify-heading">
+        <div class="group-inner">
+          <div class="group-heading">
+            <h3 id="shopify-heading">Shopify</h3>
+            <span class="group-count">2 pages</span>
+          </div>
+          <ul class="page-list">
+            <li class="page-item">
+              <a class="page-link" href="./shopify.index.html">
+                <span class="page-title">Shopify</span>
+                <span class="page-file">shopify.index.html</span>
+                <span class="view-page">View page
+                  <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>
+                </span>
+              </a>
+            </li>
+            <li class="page-item">
+              <a class="page-link" href="./shopify.2.index.html">
+                <span class="page-title">Shopify · Variant 2</span>
+                <span class="page-file">shopify.2.index.html</span>
+                <span class="view-page">View page
+                  <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="group" aria-labelledby="steel-heading">
+        <div class="group-inner">
+          <div class="group-heading">
+            <h3 id="steel-heading">Steel</h3>
+            <span class="group-count">7 pages</span>
+          </div>
+          <ul class="page-list">
+            <li class="page-item">
+              <a class="page-link" href="./steel.index.html">
+                <span class="page-title">Steel</span>
+                <span class="page-file">steel.index.html</span>
+                <span class="view-page">View page
+                  <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>
+                </span>
+              </a>
+            </li>
+            <li class="page-item">
+              <a class="page-link" href="./steel.landing.page.html">
+                <span class="page-title">Steel Landing Page</span>
+                <span class="page-file">steel.landing.page.html</span>
+                <span class="view-page">View page
+                  <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>
+                </span>
+              </a>
+            </li>
+            <li class="page-item">
+              <a class="page-link" href="./steel.landing.page.v2.html">
+                <span class="page-title">Steel Landing Page · V2</span>
+                <span class="page-file">steel.landing.page.v2.html</span>
+                <span class="view-page">View page
+                  <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>
+                </span>
+              </a>
+            </li>
+            <li class="page-item">
+              <a class="page-link" href="./steel.landing.page.v3.html">
+                <span class="page-title">Steel Landing Page · V3</span>
+                <span class="page-file">steel.landing.page.v3.html</span>
+                <span class="view-page">View page
+                  <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>
+                </span>
+              </a>
+            </li>
+            <li class="page-item">
+              <a class="page-link" href="./steel.nike.index.html">
+                <span class="page-title">Steel · Nike</span>
+                <span class="page-file">steel.nike.index.html</span>
+                <span class="view-page">View page
+                  <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>
+                </span>
+              </a>
+            </li>
+            <li class="page-item">
+              <a class="page-link" href="./steel.shopify.index.html">
+                <span class="page-title">Steel · Shopify</span>
+                <span class="page-file">steel.shopify.index.html</span>
+                <span class="view-page">View page
+                  <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>
+                </span>
+              </a>
+            </li>
+            <li class="page-item">
+              <a class="page-link" href="./steel.shopify.3.index.html">
+                <span class="page-title">Steel · Shopify · Variant 3</span>
+                <span class="page-file">steel.shopify.3.index.html</span>
+                <span class="view-page">View page
+                  <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>Website Design Gallery</p>
+      <p>12 standalone pages · Updated September 2026</p>
+    </div>
+  </footer>
+</body>
+</html>
