@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HXD direct PCB manufacturing and PCB assembly services for quality-critical electronics.">
+  <title>PCB Manufacturing &amp; Assembly — Split Hero | HXD</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            night: '#ffffff',
+            elevated: '#fafafa',
+            edge: '#e0e0e0',
+            cool: '#757575',
+            ink: '#333333',
+            sub: '#5c5c5c',
+            navy: '#003e70',
+            action: '#f58700',
+            link: '#326691',
+            aloe: '#0068bc',
+            pistachio: '#f8f8f8'
+          },
+          fontFamily: {
+            display: ['Helvetica Neue', 'Helvetica', 'Arial', 'sans-serif'],
+            body: ['Inter', 'Helvetica', 'Arial', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { background: #fff; }
+    body { font-feature-settings: "ss03"; }
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+    @keyframes factory-ring {
+      0% { opacity: 0.55; transform: scale(0.82); }
+      72%, 100% { opacity: 0; transform: scale(1.75); }
+    }
+    @keyframes factory-breathe {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.16); }
+      50% { box-shadow: 0 0 0 8px rgba(255, 255, 255, 0.05); }
+    }
+    @keyframes capability-reveal {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .capability-tab[aria-selected="true"] { color: #003e70; border-color: #003e70; }
+    .capability-tab[aria-selected="false"] { color: #5c5c5c; border-color: transparent; }
+    #pcb-capabilities thead th { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+    #pcb-capabilities tbody th,
+    #pcb-capabilities tbody td { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+    .capability-panel.is-entering { animation: capability-reveal 220ms ease-out both; }
+    #_faq_centered_cards_v6_001 [data-accordion-item] {
+      background-color: #eef3f6;
+    }
+    #_faq_centered_cards_v6_001 [data-accordion-item]:hover,
+    #_faq_centered_cards_v6_001 [data-accordion-item]:has([aria-expanded="true"]) {
+      background-color: #e5edf3;
+    }
+    #_faq_centered_cards_v6_001 [data-accordion-item] [data-accordion-trigger] {
+      --tw-ring-offset-color: #eef3f6;
+    }
+    #_faq_centered_cards_v6_001 [data-accordion-item]:hover [data-accordion-trigger],
+    #_faq_centered_cards_v6_001 [data-accordion-item]:has([aria-expanded="true"]) [data-accordion-trigger] {
+      --tw-ring-offset-color: #e5edf3;
+    }
+    .factory-play { animation: factory-breathe 2.8s ease-in-out infinite; }
+    .factory-play::before,
+    .factory-play::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      border-radius: 9999px;
+      animation: factory-ring 2.8s ease-out infinite;
+      pointer-events: none;
+    }
+    .factory-play::after { animation-delay: 1.4s; }
+    .marquee-track { animation: marquee 42s linear infinite; will-change: transform; }
+    .marquee:hover .marquee-track { animation-play-state: paused; }
+    .clients-marquee {
+      -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+      mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .factory-play,
+      .factory-play::before,
+      .factory-play::after { animation: none; }
+      .marquee-track { animation: none; transform: none; }
+      .marquee-copy[aria-hidden="true"] { display: none; }
+      .clients-marquee {
+        overflow-x: auto;
+        -webkit-mask-image: none;
+        mask-image: none;
+      }
+      .machine-tile img,
+      .machine-tile figcaption,
+      .machine-tile figcaption span { transition: none !important; transform: none !important; }
+      .capability-panel.is-entering { animation: none; }
+      * { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="overflow-x-hidden bg-night font-body text-ink antialiased">
+  <a href="#main-content" class="fixed left-4 top-4 z-50 -translate-y-24 rounded-full bg-link px-5 py-3 text-sm font-medium text-white transition focus:translate-y-0 focus:outline-none focus:ring-2 focus:ring-link focus:ring-offset-2 focus:ring-offset-white">Skip to main content</a>
+
+  <header class="border-b border-edge bg-white">
+    <div class="mx-auto flex max-w-[1800px] flex-col gap-4 px-5 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-8 sm:py-5 lg:px-12 xl:px-16">
+      <div class="flex min-w-0 items-center gap-4">
+        <img src="./hxd-circuit-logo.png" width="300" height="300" alt="HXD Circuit" class="h-14 w-14 shrink-0 rounded-lg object-contain sm:h-16 sm:w-16">
+        <div class="min-w-0">
+          <p class="font-display text-xl font-semibold leading-tight tracking-[-0.02em] text-ink sm:text-2xl">HXD Circuit</p>
+          <p class="mt-1 max-w-xl text-xs font-medium leading-4 text-sub sm:text-sm sm:leading-5">
+            High-Quality, Low-Cost PCB Prototype, Manufacturing &amp; Assembly Services
+          </p>
+        </div>
+      </div>
+
+      <a href="mailto:sales@hxdcircuit.com" class="inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-2.5 self-start rounded-full px-1 text-sm font-semibold text-navy transition-colors duration-200 hover:text-link focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-4 focus-visible:ring-offset-white sm:self-auto sm:px-3 sm:text-lg">
+        <svg class="h-5 w-5 shrink-0 text-action sm:h-6 sm:w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+          <path d="m4 7 8 6 8-6" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <span>sales@hxdcircuit.com</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="hero-title" class="relative overflow-hidden bg-night lg:grid lg:min-h-[calc(100svh-200px)] lg:grid-cols-[minmax(0,1.05fr)_minmax(480px,0.95fr)]">
+      <div class="flex min-w-0 w-full flex-col px-5 pb-8 pt-7 sm:px-8 sm:pb-9 sm:pt-8 lg:min-h-0 lg:px-12 lg:pb-4 lg:pt-4 xl:px-16">
+      
+
+        <div class="grid gap-5 py-10 sm:py-12 lg:flex lg:min-h-0 lg:flex-1 lg:flex-col lg:justify-center lg:gap-0 lg:py-3">
+          <div>
+
+            <h1 id="hero-title" class="font-display text-[32px] font-light leading-[1.04] tracking-[-0.035em] sm:text-[36px] lg:text-[48px]">
+              PCB Manufacturing,<br>
+              & Assembly
+            </h1>
+          </div>
+
+          <div class="lg:pb-0">
+            <p class="max-w-lg text-[15px] font-medium leading-6 text-sub lg:mt-8 lg:text-[16px] lg:leading-6">
+          XXX specializes in high-layer-count PCBs, exotic materials, laser-drilled microvias, blind and buried vias, and advanced via filling, all manufactured to meet strict IPC Class 2 and Class 3 requirements.
+            </p>
+            <div class="mt-5 flex flex-col items-stretch gap-2.5 sm:flex-row sm:flex-wrap sm:items-center lg:mt-4">
+              <a href="#" class="inline-flex min-h-11 w-full cursor-pointer items-center justify-center rounded-full border-2 border-action bg-action px-6 py-2.5 text-sm font-bold text-white transition-colors duration-200 hover:border-[#d97700] hover:bg-[#d97700] hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-action focus-visible:ring-offset-4 focus-visible:ring-offset-white sm:w-auto">
+                REQUEST A QUOTE
+          
+              </a>
+              <button id="view-capabilities-button" type="button" class="inline-flex min-h-11 w-full cursor-pointer items-center justify-center rounded-full border-2 border-navy bg-white px-6 py-2.5 text-sm font-medium text-navy transition-colors duration-200 hover:bg-[#eef3f6] focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-4 focus-visible:ring-offset-white sm:w-auto">
+                View Capabilities
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <dl class="grid grid-cols-2 border-y border-edge lg:grid-cols-4">
+          <div class="border-b border-r border-edge py-3 pr-3 lg:border-b-0">
+            <dt class="text-sm font-medium leading-4 text-cool">On-Time Prototyping</dt>
+            <dd class="mt-2 font-display text-2xl font-bold tabular-nums">99%</dd>
+          </div>
+          <div class="border-b border-edge py-3 pl-3 lg:border-b-0 lg:border-r">
+            <dt class="text-sm font-medium leading-4 text-cool">E-test / AOI</dt>
+            <dd class="mt-2 font-display text-2xl font-bold tabular-nums">100%</dd>
+          </div>
+          <div class="border-r border-edge py-3 pr-3 lg:pl-3">
+            <dt class="text-sm font-medium leading-4 text-cool">Fast Prototype</dt>
+            <dd class="mt-2 font-display text-2xl font-bold tabular-nums">24h</dd>
+          </div>
+          <div class="py-3 pl-3">
+            <dt class="text-sm font-medium leading-4 text-cool">Shipped on Time</dt>
+            <dd class="mt-2 font-display text-2xl font-bold tabular-nums">97%</dd>
+          </div>
+        </dl>
+
+        <div class="pt-3 lg:pt-4" aria-label="Trusted manufacturing certifications">
+          <p class="mb-2 text-[9px] font-medium uppercase tracking-[0.08em] text-cool">Certified quality · Global compliance</p>
+          <div class="grid grid-cols-4 items-center gap-3 sm:grid-cols-7 lg:gap-2">
+            <img src="./certifaction/iso_9001_2015.jpg" width="400" height="360" alt="ISO 9001:2015 certification" class="h-7 w-full object-contain" loading="eager">
+            <img src="./certifaction/iso_14001_2015.jpg" width="400" height="369" alt="ISO 14001:2015 certification" class="h-7 w-full object-contain" loading="eager">
+            <img src="./certifaction/iso_TS16949.jpg" width="400" height="375" alt="IATF 16949 quality management certification" class="h-7 w-full object-contain" loading="eager">
+            <img src="./certifaction/ul.jpg" width="372" height="371" alt="UL certification" class="h-7 w-full object-contain" loading="eager">
+            <img src="./certifaction/ipc.png" width="500" height="186" alt="IPC member certification" class="h-7 w-full object-contain" loading="eager">
+            <img src="./certifaction/rosh.jpg" width="766" height="388" alt="RoHS compliance" class="h-7 w-full object-contain" loading="eager">
+            <img src="./certifaction/reach.png" width="200" height="200" alt="REACH compliance" class="h-7 w-full object-contain" loading="eager">
+          </div>
+        </div>
+      </div>
+
+      <figure class="relative min-h-[360px] overflow-hidden bg-elevated sm:min-h-[400px] lg:min-h-0 lg:max-h-[calc(100svh-200px)]">
+        <img src="./smt-assembly-banner.webp" width="1920" height="1080" alt="HXD SMT assembly production line" class="absolute inset-0 h-full w-full object-cover object-center" fetchpriority="high">
+        <div class="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-navy/70 to-transparent" aria-hidden="true"></div>
+        <figcaption class="absolute bottom-0 left-0 max-w-xl px-6 pb-7 text-sm font-medium leading-6 text-white sm:px-8 sm:pb-9 lg:px-10 lg:pb-8">
+          Advanced PCB & PCBA manufacturing
+        </figcaption>
+      </figure>
+    </section>
+
+  
+
+
+
+    <section aria-labelledby="clients-title" class=" bg-[#FAFAFA] py-8 sm:py-8 lg:py-8">
+   
+
+      <div class="clients-marquee marquee overflow-hidden" aria-label="Client logo showcase">
+        <div class="marquee-track flex w-max items-center py-8 sm:py-8">
+          <div class="marquee-copy flex shrink-0 items-center gap-14 pr-14 sm:gap-20 sm:pr-20 lg:gap-24 lg:pr-24" role="list">
+            <span role="listitem" class="min-w-36 text-center font-display text-[25px] font-bold tracking-[0.16em] text-navy sm:min-w-44 sm:text-[30px]"><span class="text-action">V</span>OLTEX</span>
+            <span role="listitem" class="min-w-36 text-center font-display text-2xl font-light italic tracking-[0.22em] text-[#42657d] sm:min-w-44 sm:text-[28px]">NEXTRON</span>
+            <span role="listitem" class="min-w-36 text-center text-[27px] font-bold tracking-[0.08em] text-[#59495f] [font-family:Georgia,serif] sm:min-w-44 sm:text-[31px]">ARKON</span>
+            <span role="listitem" class="min-w-36 text-center font-display text-[26px] font-black tracking-[-0.04em] text-[#314d42] sm:min-w-44 sm:text-[31px]">TEK<span class="font-light text-[#6c8579]">RA</span></span>
+            <span role="listitem" class="min-w-36 text-center font-display text-[24px] font-medium tracking-[0.12em] text-[#8a4f36] sm:min-w-44 sm:text-[29px]">novaCORE</span>
+            <span role="listitem" class="min-w-36 text-center text-[27px] font-semibold italic tracking-[0.04em] text-[#315c72] [font-family:Georgia,serif] sm:min-w-44 sm:text-[31px]">Aerix</span>
+            <span role="listitem" class="min-w-36 text-center text-[24px] font-bold tracking-[0.18em] text-[#4b5563] [font-family:Courier_New,monospace] sm:min-w-44 sm:text-[28px]">ELTRON</span>
+            <span role="listitem" class="min-w-36 text-center font-display text-[24px] font-light tracking-[0.2em] text-[#526074] sm:min-w-44 sm:text-[29px]">VISIONIC</span>
+            <span role="listitem" class="min-w-36 text-center font-display text-[25px] font-bold tracking-[-0.02em] text-[#6f483f] sm:min-w-44 sm:text-[30px]">DYNA<span class="font-light">TECH</span></span>
+            <span role="listitem" class="min-w-36 text-center text-[25px] font-semibold tracking-[0.14em] text-[#455f68] [font-family:Georgia,serif] sm:min-w-44 sm:text-[29px]">ORBITAL</span>
+          </div>
+          <div class="marquee-copy flex shrink-0 items-center gap-14 pr-14 sm:gap-20 sm:pr-20 lg:gap-24 lg:pr-24" aria-hidden="true">
+            <span class="min-w-36 text-center font-display text-[25px] font-bold tracking-[0.16em] text-navy sm:min-w-44 sm:text-[30px]"><span class="text-action">V</span>OLTEX</span>
+            <span class="min-w-36 text-center font-display text-2xl font-light italic tracking-[0.22em] text-[#42657d] sm:min-w-44 sm:text-[28px]">NEXTRON</span>
+            <span class="min-w-36 text-center text-[27px] font-bold tracking-[0.08em] text-[#59495f] [font-family:Georgia,serif] sm:min-w-44 sm:text-[31px]">ARKON</span>
+            <span class="min-w-36 text-center font-display text-[26px] font-black tracking-[-0.04em] text-[#314d42] sm:min-w-44 sm:text-[31px]">TEK<span class="font-light text-[#6c8579]">RA</span></span>
+            <span class="min-w-36 text-center font-display text-[24px] font-medium tracking-[0.12em] text-[#8a4f36] sm:min-w-44 sm:text-[29px]">novaCORE</span>
+            <span class="min-w-36 text-center text-[27px] font-semibold italic tracking-[0.04em] text-[#315c72] [font-family:Georgia,serif] sm:min-w-44 sm:text-[31px]">Aerix</span>
+            <span class="min-w-36 text-center text-[24px] font-bold tracking-[0.18em] text-[#4b5563] [font-family:Courier_New,monospace] sm:min-w-44 sm:text-[28px]">ELTRON</span>
+            <span class="min-w-36 text-center font-display text-[24px] font-light tracking-[0.2em] text-[#526074] sm:min-w-44 sm:text-[29px]">VISIONIC</span>
+            <span class="min-w-36 text-center font-display text-[25px] font-bold tracking-[-0.02em] text-[#6f483f] sm:min-w-44 sm:text-[30px]">DYNA<span class="font-light">TECH</span></span>
+            <span class="min-w-36 text-center text-[25px] font-semibold tracking-[0.14em] text-[#455f68] [font-family:Georgia,serif] sm:min-w-44 sm:text-[29px]">ORBITAL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+      <section aria-labelledby="direct-manufacturer-title" id="direct-manufacturer">
+      <div class="mx-auto grid max-w-[1800px] lg:grid-cols-2">
+        <figure class="relative min-h-[340px] overflow-hidden bg-elevated sm:min-h-[440px] lg:min-h-[560px]">
+          <img src="./direct-pcb-manufacturer.png" width="1677" height="943" alt="Engineer operating PCB inspection equipment inside the HXD factory" class="absolute inset-0 h-full w-full object-cover object-center" loading="lazy">
+          <div class="absolute inset-0 bg-navy/10" aria-hidden="true"></div>
+          <button type="button" aria-label="Play factory overview video" class="factory-play absolute left-1/2 top-1/2 z-10 flex h-20 w-20 -translate-x-1/2 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-action bg-action text-white transition-transform duration-200 hover:-translate-x-1/2 hover:-translate-y-1/2 hover:scale-105 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-navy sm:h-24 sm:w-24">
+            <svg class="ml-1 h-7 w-7 sm:h-8 sm:w-8" viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M11.5 8.5 24 16 11.5 23.5Z" fill="currentColor"/>
+            </svg>
+          </button>
+        </figure>
+
+        <div class="flex items-center px-5 py-12 sm:px-8 sm:py-14 lg:px-12 lg:py-12 xl:px-16">
+          <div class="max-w-2xl">
+  
+            <h2 id="direct-manufacturer-title" class="font-display text-[28px] font-light leading-[1.1] tracking-[-0.035em] text-ink sm:text-[30px] lg:text-[32px]">
+              We’re a direct PCB manufacturer, not a broker.
+            </h2>
+            <p class="mt-4 max-w-xl text-base font-medium leading-7 text-sub sm:text-[17px]">
+              Our factory is located in Guangzhou, with over 20 years of PCB manufacturing experience and a team of more than 900 employees. 
+
+              We have served customers across industries including consumer electronics, aerospace, medical devices, and autonomous driving. You are always welcome to visit our factory and see our production capabilities firsthand.
+            </p>
+
+            <a href="mailto:?subject=PCB%20Quote%20Request" class="mt-6 inline-flex min-h-11 cursor-pointer items-center justify-center rounded-full border-2 border-navy bg-navy px-6 py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:border-[#002f57] hover:bg-[#002f57] focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-4 focus-visible:ring-offset-white">
+              REQUEST A QUOTE
+            </a>
+
+           
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="quality-standards-title" class="bg-navy text-white">
+      <div class="mx-auto grid max-w-[1800px] lg:grid-cols-2">
+        <div class="grid min-h-[660px] grid-cols-2 grid-rows-3 gap-px overflow-hidden bg-white/20 sm:min-h-[720px] lg:order-2 lg:min-h-[720px]" aria-label="PCB manufacturing and inspection equipment">
+          <figure class="machine-tile group relative min-h-0 overflow-hidden bg-elevated">
+            <img src="./machine/AOI-INNER-TEST.JPG" alt="AOI inner-layer PCB inspection equipment" class="absolute inset-0 h-full w-full object-cover object-center transition duration-500 ease-out group-hover:scale-[1.06]" loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#06131c]/85 via-[#06131c]/5 to-transparent transition-colors duration-300 group-hover:from-[#06131c]/95" aria-hidden="true"></div>
+            <figcaption class="absolute inset-x-0 bottom-0 p-4 text-sm font-medium text-white transition-transform duration-300 group-hover:-translate-y-1 sm:p-5">
+              <span class="mb-2 block h-0.5 w-5 bg-action transition-all duration-300 group-hover:w-9" aria-hidden="true"></span>
+              AOI Inner-Layer Test
+            </figcaption>
+          </figure>
+          <figure class="machine-tile group relative min-h-0 overflow-hidden bg-elevated">
+            <img src="./machine/CCD Exposure Machine.webp" alt="Technicians operating a CCD exposure machine" class="absolute inset-0 h-full w-full object-cover object-center transition duration-500 ease-out group-hover:scale-[1.06]" loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#06131c]/85 via-[#06131c]/5 to-transparent transition-colors duration-300 group-hover:from-[#06131c]/95" aria-hidden="true"></div>
+            <figcaption class="absolute inset-x-0 bottom-0 p-4 text-sm font-medium text-white transition-transform duration-300 group-hover:-translate-y-1 sm:p-5">
+              <span class="mb-2 block h-0.5 w-5 bg-action transition-all duration-300 group-hover:w-9" aria-hidden="true"></span>
+              CCD Exposure
+            </figcaption>
+          </figure>
+          <figure class="machine-tile group relative min-h-0 overflow-hidden bg-elevated">
+            <img src="./machine/COPPER.JPG" alt="Automated PCB copper processing line" class="absolute inset-0 h-full w-full object-cover object-center transition duration-500 ease-out group-hover:scale-[1.06]" loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#06131c]/85 via-[#06131c]/5 to-transparent transition-colors duration-300 group-hover:from-[#06131c]/95" aria-hidden="true"></div>
+            <figcaption class="absolute inset-x-0 bottom-0 p-4 text-sm font-medium text-white transition-transform duration-300 group-hover:-translate-y-1 sm:p-5">
+              <span class="mb-2 block h-0.5 w-5 bg-action transition-all duration-300 group-hover:w-9" aria-hidden="true"></span>
+              Copper Processing Line
+            </figcaption>
+          </figure>
+          <figure class="machine-tile group relative min-h-0 overflow-hidden bg-elevated">
+            <img src="./machine/MACHIN2.JPG" alt="PCB CNC drilling production equipment" class="absolute inset-0 h-full w-full object-cover object-center transition duration-500 ease-out group-hover:scale-[1.06]" loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#06131c]/85 via-[#06131c]/5 to-transparent transition-colors duration-300 group-hover:from-[#06131c]/95" aria-hidden="true"></div>
+            <figcaption class="absolute inset-x-0 bottom-0 p-4 text-sm font-medium text-white transition-transform duration-300 group-hover:-translate-y-1 sm:p-5">
+              <span class="mb-2 block h-0.5 w-5 bg-action transition-all duration-300 group-hover:w-9" aria-hidden="true"></span>
+              CNC Drilling
+            </figcaption>
+          </figure>
+          <figure class="machine-tile group relative min-h-0 overflow-hidden bg-elevated">
+            <img src="./machine/X-RAY-3.JPG" alt="Engineer operating PCB X-ray inspection equipment" class="absolute inset-0 h-full w-full object-cover object-center transition duration-500 ease-out group-hover:scale-[1.06]" loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#06131c]/85 via-[#06131c]/5 to-transparent transition-colors duration-300 group-hover:from-[#06131c]/95" aria-hidden="true"></div>
+            <figcaption class="absolute inset-x-0 bottom-0 p-4 text-sm font-medium text-white transition-transform duration-300 group-hover:-translate-y-1 sm:p-5">
+              <span class="mb-2 block h-0.5 w-5 bg-action transition-all duration-300 group-hover:w-9" aria-hidden="true"></span>
+              X-Ray Inspection
+            </figcaption>
+          </figure>
+          <figure class="machine-tile group relative min-h-0 overflow-hidden bg-elevated">
+            <img src="./machine/quality-aoi-inspection.webp" alt="Automated optical inspection equipment for PCB quality control" class="absolute inset-0 h-full w-full object-cover object-center transition duration-500 ease-out group-hover:scale-[1.06]" loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#06131c]/85 via-[#06131c]/5 to-transparent transition-colors duration-300 group-hover:from-[#06131c]/95" aria-hidden="true"></div>
+            <figcaption class="absolute inset-x-0 bottom-0 p-4 text-sm font-medium text-white transition-transform duration-300 group-hover:-translate-y-1 sm:p-5">
+              <span class="mb-2 block h-0.5 w-5 bg-action transition-all duration-300 group-hover:w-9" aria-hidden="true"></span>
+              Automated Optical Inspection
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="flex items-center px-5 py-16 sm:px-8 sm:py-20 lg:order-1 lg:px-12 lg:py-16 xl:px-16">
+          <div class="max-w-2xl">
+            <h2 id="quality-standards-title" class="font-display text-[28px] font-light leading-[1.1] tracking-[-0.035em] text-white sm:text-[30px] lg:text-[32px]">
+              Quality Standards &amp; Certifications
+            </h2>
+            <div class="mt-5 max-w-xl space-y-5 text-lg font-medium leading-8 text-white/80">
+              <p>At XXX, every PCB undergoes rigorous testing in addition to standard visual inspection. Our factory is equipped with industry-standard testing equipment, including flying probe testers and X-ray inspection systems.</p>
+              <p>Our manufacturing processes are certified to ISO 9001, ISO 14001, ISO 13485, and IATF 16949 standards, with UL, RoHS, and REACH compliance to support consistent PCB quality and global regulatory requirements.</p>
+            </div>
+
+            <a href="mailto:?subject=PCB%20Quote%20Request" class="mt-8 inline-flex min-h-12 cursor-pointer items-center justify-center rounded-full border-2 border-action bg-action px-7 py-3 text-base font-semibold text-white transition-colors duration-200 hover:border-[#d97700] hover:bg-[#d97700] focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-navy">
+              REQUEST A QUOTE
+            </a>
+
+           
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="capabilities-title" id="pcb-capabilities" class="border-t border-edge bg-night py-12 sm:py-14 lg:py-14">
+      <div class="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
+        <div class="text-center max-w-5xl mx-auto">
+          <h2 id="capabilities-title" class="mb-4 font-display text-[28px]  leading-[1.1] tracking-[-0.035em] text-ink sm:text-[30px] lg:col-span-7 lg:text-[32px]">
+            Advanced PCB Manufacturing Capabilities
+          </h2>
+          <div class=" space-y-3 text-base font-medium text-left leading-7 text-sub lg:col-span-5">
+            <p>We use premium materials and advanced manufacturing processes to produce complex PCBs with high precision and reliability.
+            Our PCB fabrication follows IPC-6012 and IPC-A-600 Class 2 requirements, while PCB assembly is built and inspected to J-STD-001 and IPC-A-610 Class 2 standards.</p>
+      
+          </div>
+        </div>
+
+        <div class="mt-8 sm:mt-10 lg:mt-10 max-w-5xl mx-auto">
+          <div class="flex border-b border-edge" role="tablist" aria-label="PCB capability categories">
+            <button id="pcb-manufacturing-tab" type="button" role="tab" aria-selected="true" aria-controls="pcb-manufacturing-panel" data-capability-tab="pcb-manufacturing-panel" class="capability-tab min-h-11 flex-1 cursor-pointer border-b-[3px] px-3 py-2.5 text-left text-sm font-semibold transition-colors duration-200 hover:bg-[#f8f8f8] focus:outline-none focus-visible:ring-2 focus-visible:ring-link focus-visible:ring-inset sm:flex-none sm:px-6 sm:text-base">
+              PCB Manufacturing
+            </button>
+            <button id="pcb-assembly-tab" type="button" role="tab" aria-selected="false" aria-controls="pcb-assembly-panel" data-capability-tab="pcb-assembly-panel" tabindex="-1" class="capability-tab min-h-11 flex-1 cursor-pointer border-b-[3px] px-3 py-2.5 text-left text-sm font-semibold transition-colors duration-200 hover:bg-[#f8f8f8] focus:outline-none focus-visible:ring-2 focus-visible:ring-link focus-visible:ring-inset sm:flex-none sm:px-6 sm:text-base">
+              PCB Assembly Capability
+            </button>
+          </div>
+
+          <div id="pcb-manufacturing-panel" class="capability-panel" role="tabpanel" aria-labelledby="pcb-manufacturing-tab" tabindex="0">
+            <table class="w-full table-fixed border-collapse text-left">
+              <caption class="sr-only">PCB manufacturing capability specifications</caption>
+              <colgroup><col class="w-2/5"><col class="w-3/5"></colgroup>
+              <thead class="bg-[#f8f8f8]">
+                <tr class="border-b border-edge">
+                  <th scope="col" class="px-4 py-4 text-xs font-semibold uppercase tracking-[0.08em] text-cool sm:px-6">Capability</th>
+                  <th scope="col" class="px-4 py-4 text-xs font-semibold uppercase tracking-[0.08em] text-cool sm:px-6">Specification</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Layer Count</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">1–40 Layers</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">PCB Thickness</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">0.4–6.0 mm</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Min. Line / Space</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">3 / 3 mil</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Min. Finished Hole</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">0.15 mm</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Copper Thickness</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">0.5–14 oz</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Aspect Ratio</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">Up to 25:1</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Impedance Control</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">±5%</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Surface Finish</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">ENIG, HASL, OSP, Immersion Silver</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Materials</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">FR-4, Rogers, PTFE, Aluminum, Polyimide</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Quality Standard</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">IPC Class 2 / Class 3 Available</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div id="pcb-assembly-panel" class="capability-panel" role="tabpanel" aria-labelledby="pcb-assembly-tab" tabindex="0" hidden>
+            <table class="w-full table-fixed border-collapse text-left">
+              <caption class="sr-only">PCB assembly capability specifications</caption>
+              <colgroup><col class="w-2/5"><col class="w-3/5"></colgroup>
+              <thead class="bg-[#f8f8f8]">
+                <tr class="border-b border-edge">
+                  <th scope="col" class="px-4 py-4 text-xs font-semibold uppercase tracking-[0.08em] text-cool sm:px-6">Capability</th>
+                  <th scope="col" class="px-4 py-4 text-xs font-semibold uppercase tracking-[0.08em] text-cool sm:px-6">Specification</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Assembly Type</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">SMT / THT / Mixed</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Minimum Component</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">01005</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">BGA Pitch</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">Down to 0.20 mm</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Placement Accuracy</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">±0.03 mm</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">PCB Type</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">Rigid / Flex / Rigid-Flex / MCPCB</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Soldering</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">Lead-Free / RoHS</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Inspection</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">SPI / AOI / X-Ray</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Testing</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">Flying Probe / ICT / Functional Test</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Production Volume</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">Prototype to Mass Production</td></tr>
+                <tr class="border-b border-edge transition-colors duration-200 hover:bg-[#fafafa]"><th scope="row" class="px-4 py-5 text-sm font-semibold leading-6 text-ink sm:px-6 sm:text-base">Assembly Standard</th><td class="break-words px-4 py-5 text-sm font-medium leading-6 text-sub sm:px-6 sm:text-base">IPC-A-610 Class 2 / Class 3 Available</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="_faq_centered_cards_v6_001" class="py-16 sm:py-16 bg-[#F8F8F8] ">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" data-true-original-class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" data-original-class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <!-- Centered Header with Rose Accent -->
+    <div class="text-center max-w-2xl mx-auto mb-10" data-motion="hero" data-true-original-class="text-center max-w-2xl mx-auto mb-16" data-original-class="text-center max-w-2xl mx-auto mb-16">
+    
+      
+      <h2 class="text-[28px] sm:text-[30px] lg:text-[32px] font-bold text-ink leading-[1.15]" data-true-original-class="text-3xl sm:text-4xl lg:text-5xl font-bold text-ink leading-tight" data-original-class="text-3xl sm:text-4xl lg:text-5xl font-bold text-ink leading-tight">
+        <span data-animate="heading"><span class="motion-word" style="display: inline-block; opacity: 1; transform: translateY(0px); filter: blur(0px);">Frequently</span> <span class="motion-word" style="display: inline-block; opacity: 1; transform: translateY(0px); filter: blur(0px);">asked</span> <span class="motion-word" style="display: inline-block; opacity: 1; transform: translateY(0px); filter: blur(0px);">questions</span></span>
+      </h2>
+      
+  
+    </div>
+    
+    <!-- Two Column FAQ Grid -->
+    <div class="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto" data-true-original-class="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto" data-original-class="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+
+      <div data-accordion-item data-motion="card" class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors" data-true-original-class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors" data-original-class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors">
+        <button id="faq-trigger-1" type="button" data-accordion-trigger aria-expanded="false" aria-controls="faq-answer-1" class="accordion-btn flex min-h-11 w-full cursor-pointer items-start justify-between gap-4 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-4 focus-visible:ring-offset-elevated">
+          <span class="block text-lg font-semibold text-ink">What services do you offer?</span>
+          <span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#eaf1f6]" aria-hidden="true">
+            <svg class="accordion-icon h-4 w-4 text-navy transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12m6-6H6"></path>
+            </svg>
+          </span>
+        </button>
+        <div id="faq-answer-1" data-accordion-content role="region" aria-labelledby="faq-trigger-1" class="accordion-content overflow-hidden opacity-0 transition-[max-height,opacity] duration-300 ease-out" style="max-height: 0;">
+          <p class="pt-4 text-sub">PCB Fabrication, Consigned PCB Assembly, and Full Turnkey Service.</p>
+        </div>
+      </div>
+
+      <div data-accordion-item data-motion="card" class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors" data-true-original-class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors" data-original-class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors">
+        <button id="faq-trigger-2" type="button" data-accordion-trigger aria-expanded="false" aria-controls="faq-answer-2" class="accordion-btn flex min-h-11 w-full cursor-pointer items-start justify-between gap-4 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-4 focus-visible:ring-offset-elevated">
+          <span class="block text-lg font-semibold text-ink">Do you have any  MOQ requirement?</span>
+          <span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#eaf1f6]" aria-hidden="true">
+            <svg class="accordion-icon h-4 w-4 text-navy transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12m6-6H6"></path>
+            </svg>
+          </span>
+        </button>
+        <div id="faq-answer-2" data-accordion-content role="region" aria-labelledby="faq-trigger-2" class="accordion-content overflow-hidden opacity-0 transition-[max-height,opacity] duration-300 ease-out" style="max-height: 0;">
+          <p class="pt-4 text-sub">We have no MOQ. Whether you need a 1-piece prototype or 10,000+ pieces for mass production, we support all stages of your product lifecycle.</p>
+        </div>
+      </div>
+
+      <div data-accordion-item data-motion="card" class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors" data-true-original-class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors" data-original-class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors">
+        <button id="faq-trigger-3" type="button" data-accordion-trigger aria-expanded="false" aria-controls="faq-answer-3" class="accordion-btn flex min-h-11 w-full cursor-pointer items-start justify-between gap-4 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-4 focus-visible:ring-offset-elevated">
+          <span class="block text-lg font-semibold text-ink">What is your standard lead time?</span>
+          <span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#eaf1f6]" aria-hidden="true">
+            <svg class="accordion-icon h-4 w-4 text-navy transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12m6-6H6"></path>
+            </svg>
+          </span>
+        </button>
+        <div id="faq-answer-3" data-accordion-content role="region" aria-labelledby="faq-trigger-3" class="accordion-content overflow-hidden opacity-0 transition-[max-height,opacity] duration-300 ease-out" style="max-height: 0;">
+          <p class="pt-4 text-sub">Prototypes (2-layer): 24–48 hours.<br>Standard Production: 5–7 working days.<br>Mass Production: 10–15 working days depending on complexity.<br>We also support expedited orders for your urgent demands,Pls. contact our experts for accurate lead time.</p>
+        </div>
+      </div>
+
+      <div data-accordion-item data-motion="card" class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors" data-true-original-class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors" data-original-class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors">
+        <button id="faq-trigger-4" type="button" data-accordion-trigger aria-expanded="false" aria-controls="faq-answer-4" class="accordion-btn flex min-h-11 w-full cursor-pointer items-start justify-between gap-4 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-4 focus-visible:ring-offset-elevated">
+          <span class="block text-lg font-semibold text-ink">What payment methods does XXX support?</span>
+          <span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#eaf1f6]" aria-hidden="true">
+            <svg class="accordion-icon h-4 w-4 text-navy transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12m6-6H6"></path>
+            </svg>
+          </span>
+        </button>
+        <div id="faq-answer-4" data-accordion-content role="region" aria-labelledby="faq-trigger-4" class="accordion-content overflow-hidden opacity-0 transition-[max-height,opacity] duration-300 ease-out" style="max-height: 0;">
+          <p class="pt-4 text-sub">We offer flexible payment options to suit your procurement needs. We support PayPal, Bank Transfer (T/T). For long-term partners and qualified corporate clients, we provide Net 30 day payment terms to help you optimize your cash flow and manage scale production orders with ease.</p>
+        </div>
+      </div>
+
+      <div data-accordion-item data-motion="card" class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors " data-true-original-class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors md:col-span-2" data-original-class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors md:col-span-2">
+        <button id="faq-trigger-5" type="button" data-accordion-trigger aria-expanded="false" aria-controls="faq-answer-5" class="accordion-btn flex min-h-11 w-full cursor-pointer items-start justify-between gap-4 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-4 focus-visible:ring-offset-elevated">
+          <span class="block text-lg font-semibold text-ink">What should I do if a product has a problem?</span>
+          <span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#eaf1f6]" aria-hidden="true">
+            <svg class="accordion-icon h-4 w-4 text-navy transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12m6-6H6"></path>
+            </svg>
+          </span>
+        </button>
+        <div id="faq-answer-5" data-accordion-content role="region" aria-labelledby="faq-trigger-5" class="accordion-content overflow-hidden opacity-0 transition-[max-height,opacity] duration-300 ease-out" style="max-height: 0;">
+          <div class="pt-4 text-sub">
+            <p>If you experience any quality issues, our team will work with you to resolve them quickly and efficiently.</p>
+            <ul class="mt-3 list-disc space-y-2 pl-5">
+              <li><strong class="font-semibold text-ink">Report the Issue:</strong> Send us photos and a brief description of the problem. Our quality team will review it immediately.</li>
+              <li><strong class="font-semibold text-ink">Response Within 24 Hours:</strong> We will provide an initial assessment and next steps within 24 hours.</li>
+              <li><strong class="font-semibold text-ink">Fast Resolution:</strong> Once the issue is confirmed, we will arrange rework, replacement, or compensation as appropriate until the problem is fully resolved.</li>
+            </ul>
+          </div>
+        </div>
+
+
+      </div>
+
+
+   <div data-accordion-item data-motion="card" class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors " data-true-original-class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors md:col-span-2" data-original-class="self-start bg-elevated rounded-2xl p-6 hover:bg-[#eef3f6] transition-colors md:col-span-2">
+        <button id="faq-trigger-6" type="button" data-accordion-trigger aria-expanded="false" aria-controls="faq-answer-5" class="accordion-btn flex min-h-11 w-full cursor-pointer items-start justify-between gap-4 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-4 focus-visible:ring-offset-elevated">
+          <span class="block text-lg font-semibold text-ink">What should I do if a product has a problem?</span>
+          <span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#eaf1f6]" aria-hidden="true">
+            <svg class="accordion-icon h-4 w-4 text-navy transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12m6-6H6"></path>
+            </svg>
+          </span>
+        </button>
+        <div id="faq-answer-6" data-accordion-content role="region" aria-labelledby="faq-trigger-5" class="accordion-content overflow-hidden opacity-0 transition-[max-height,opacity] duration-300 ease-out" style="max-height: 0;">
+          <div class="pt-4 text-sub">
+            <p>If you experience any quality issues, our team will work with you to resolve them quickly and efficiently.</p>
+            <ul class="mt-3 list-disc space-y-2 pl-5">
+              <li><strong class="font-semibold text-ink">Report the Issue:</strong> Send us photos and a brief description of the problem. Our quality team will review it immediately.</li>
+              <li><strong class="font-semibold text-ink">Response Within 24 Hours:</strong> We will provide an initial assessment and next steps within 24 hours.</li>
+              <li><strong class="font-semibold text-ink">Fast Resolution:</strong> Once the issue is confirmed, we will arrange rework, replacement, or compensation as appropriate until the problem is fully resolved.</li>
+            </ul>
+          </div>
+        </div>
+
+        
+      </div>
+
+    </div>
+    
+  
+    
+  </div>
+
+  <script>
+  (function() {
+    function initAccordion() {
+      const section = document.getElementById('_faq_centered_cards_v6_001');
+      if (!section) return;
+
+      const items = Array.from(section.querySelectorAll('[data-accordion-item]'));
+
+      function closeItem(item) {
+        const trigger = item.querySelector('[data-accordion-trigger]');
+        const content = item.querySelector('[data-accordion-content]');
+        const iconPath = trigger?.querySelector('.accordion-icon path');
+        if (!trigger || !content) return;
+
+        trigger.setAttribute('aria-expanded', 'false');
+        content.setAttribute('aria-hidden', 'true');
+        content.style.maxHeight = '0px';
+        content.classList.remove('opacity-100');
+        content.classList.add('opacity-0');
+        item.classList.remove('bg-[#eef3f6]');
+        if (iconPath) iconPath.setAttribute('d', 'M12 6v12m6-6H6');
+      }
+
+      function openItem(item) {
+        const trigger = item.querySelector('[data-accordion-trigger]');
+        const content = item.querySelector('[data-accordion-content]');
+        const iconPath = trigger?.querySelector('.accordion-icon path');
+        if (!trigger || !content) return;
+
+        items.forEach(otherItem => {
+          if (otherItem !== item) closeItem(otherItem);
+        });
+
+        trigger.setAttribute('aria-expanded', 'true');
+        content.setAttribute('aria-hidden', 'false');
+        content.classList.remove('opacity-0');
+        content.classList.add('opacity-100');
+        content.style.maxHeight = `${content.scrollHeight}px`;
+        item.classList.add('bg-[#eef3f6]');
+        if (iconPath) iconPath.setAttribute('d', 'M6 12h12');
+      }
+
+      items.forEach(item => {
+        const trigger = item.querySelector('[data-accordion-trigger]');
+        if (!trigger || trigger.dataset.accordionReady === 'true') return;
+
+        trigger.dataset.accordionReady = 'true';
+        closeItem(item);
+        trigger.addEventListener('click', () => {
+          const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+          if (isOpen) closeItem(item);
+          else openItem(item);
+        });
+      });
+
+      window.addEventListener('resize', () => {
+        const openItemElement = items.find(item => item.querySelector('[data-accordion-trigger]')?.getAttribute('aria-expanded') === 'true');
+        const openContent = openItemElement?.querySelector('[data-accordion-content]');
+        if (openContent) openContent.style.maxHeight = `${openContent.scrollHeight}px`;
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initAccordion);
+    } else {
+      initAccordion();
+    }
+  })();
+  </script>
+</section>
+
+
+<section id="_features_dark_carousel_v6_001" class="overflow-hidden bg-navy py-16 text-white sm:py-16">
+  <style>
+    @keyframes scroll-left {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .carousel-track {
+      display: flex;
+      width: max-content;
+      animation: scroll-left 42s linear infinite;
+      will-change: transform;
+    }
+    .carousel-track:hover { animation-play-state: paused; }
+    .carousel-track > div > div {
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: #143a65;
+      transition: transform 220ms ease, border-color 220ms ease, background-color 220ms ease;
+    }
+    .carousel-track > div > div:hover { transform: translateY(-4px); border-color: rgba(245, 135, 0, 0.55); background-color: #174872; }
+    .carousel-track > div > div > img { object-fit: contain; background: #f4f6f7; padding: 1rem; }
+    .carousel-track h3 { min-height: 1.5rem; }
+    @media (prefers-reduced-motion: reduce) {
+      .carousel-track { animation: none; transform: none; }
+      .carousel-track > div > div, .carousel-track > div > div:hover { transition: none; transform: none; }
+    }
+  </style>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" data-true-original-class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" data-original-class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Header - Split Layout -->
+    <div data-motion="hero" class="grid lg:grid-cols-2 gap-6 items-end pb-8" data-true-original-class="grid lg:grid-cols-2 gap-8 items-end pb-12" data-original-class="grid lg:grid-cols-2 gap-8 items-end pb-12" style="opacity: 1;">
+      <div>
+     
+        <h2 class="font-display text-[28px] font-light leading-[1.1] tracking-[-0.035em] text-white sm:text-[30px] lg:text-[32px]">
+          <span data-animate="heading" style="opacity: 1;">
+            Our PCB Portfolio
+          </span>
+        </h2>
+      </div>
+      <div>
+        <p data-animate="text" class="text-base leading-7 text-white/75 sm:text-lg sm:leading-8">
+         Trusted by 9,000+ companies worldwide, with over 1.2 million PCB and PCBA products delivered across diverse projects.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carousel -->
+  <div data-motion="carousel" class="relative" role="region" aria-label="PCB project portfolio carousel">
+    <div class="carousel-track" data-true-original-class="carousel-track" data-original-class="carousel-track">
+      <!-- Card 1 -->
+      <div class="shrink-0 w-80 mx-3" data-true-original-class="shrink-0 w-80 mx-3" data-original-class="shrink-0 w-80 mx-3">
+        <div class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden" data-true-original-class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden" data-original-class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden">
+          <img data-motion="image" class="h-60 w-full object-contain" src="./pcbs/10-layer-pcb-1.png" alt="10-layer high-density interconnect PCB" loading="lazy">
+          <div class="p-6" data-true-original-class="p-6" data-original-class="p-6">
+            <h3 class="mb-4 text-xl font-semibold leading-7 text-white">10-Layer HDI Control PCB</h3>
+            <dl class="divide-y divide-white/10 border-t border-white/10 text-sm"><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Layers</dt><dd class="font-medium text-white">10 Layers</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Material</dt><dd class="font-medium text-white">High-Tg FR-4</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Surface Finish</dt><dd class="font-medium text-white">ENIG</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Application</dt><dd class="font-medium text-white">Industrial Control</dd></div><div class="grid grid-cols-[42%_58%] gap-3 pt-3"><dt class="text-white/60">Finished Board Thickness</dt><dd class="font-medium text-white">1.6 mm</dd></div></dl>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="shrink-0 w-80 mx-3" data-true-original-class="shrink-0 w-80 mx-3" data-original-class="shrink-0 w-80 mx-3">
+        <div class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden" data-true-original-class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden" data-original-class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden">
+          <img data-motion="image" class="h-60 w-full object-contain" src="./pcbs/12Layer-FR4-ISOLA-370HR-Tg170.jpg" alt="12-layer Isola high-temperature PCB" loading="lazy">
+          <div class="p-6" data-true-original-class="p-6" data-original-class="p-6">
+            <h3 class="mb-4 text-xl font-semibold leading-7 text-white">12-Layer High-Tg Multilayer PCB</h3>
+            <dl class="divide-y divide-white/10 border-t border-white/10 text-sm"><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Layers</dt><dd class="font-medium text-white">12 Layers</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Material</dt><dd class="font-medium text-white">Isola 370HR Tg170</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Surface Finish</dt><dd class="font-medium text-white">ENIG</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Application</dt><dd class="font-medium text-white">Telecommunications</dd></div><div class="grid grid-cols-[42%_58%] gap-3 pt-3"><dt class="text-white/60">Finished Board Thickness</dt><dd class="font-medium text-white">1.6 mm</dd></div></dl>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="shrink-0 w-80 mx-3" data-true-original-class="shrink-0 w-80 mx-3" data-original-class="shrink-0 w-80 mx-3">
+        <div class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden" data-true-original-class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden" data-original-class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden">
+          <img data-motion="image" class="h-60 w-full object-contain" src="./pcbs/4_layer_60mil_rogers4350b.jpg" alt="4-layer Rogers 4350B radio-frequency PCB" loading="lazy">
+          <div class="p-6" data-true-original-class="p-6" data-original-class="p-6">
+            <h3 class="mb-4 text-xl font-semibold leading-7 text-white">4-Layer Rogers RF PCB</h3>
+            <dl class="divide-y divide-white/10 border-t border-white/10 text-sm"><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Layers</dt><dd class="font-medium text-white">4 Layers</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Material</dt><dd class="font-medium text-white">Rogers 4350B</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Surface Finish</dt><dd class="font-medium text-white">Immersion Gold</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Application</dt><dd class="font-medium text-white">RF Communications</dd></div><div class="grid grid-cols-[42%_58%] gap-3 pt-3"><dt class="text-white/60">Finished Board Thickness</dt><dd class="font-medium text-white">1.52 mm</dd></div></dl>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="shrink-0 w-80 mx-3" data-true-original-class="shrink-0 w-80 mx-3" data-original-class="shrink-0 w-80 mx-3">
+        <div class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden" data-true-original-class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden" data-original-class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden">
+          <img data-motion="image" class="h-60 w-full object-contain" src="./pcbs/4_layer_hybrid_pcb_board_ro4003c_and_fr_4-.jpg" alt="4-layer hybrid Rogers RO4003C and FR-4 PCB" loading="lazy">
+          <div class="p-6" data-true-original-class="p-6" data-original-class="p-6">
+            <h3 class="mb-4 text-xl font-semibold leading-7 text-white">4-Layer Hybrid RF PCB</h3>
+            <dl class="divide-y divide-white/10 border-t border-white/10 text-sm"><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Layers</dt><dd class="font-medium text-white">4 Layers</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Material</dt><dd class="font-medium text-white">RO4003C + FR-4</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Surface Finish</dt><dd class="font-medium text-white">ENIG</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Application</dt><dd class="font-medium text-white">Microwave Systems</dd></div><div class="grid grid-cols-[42%_58%] gap-3 pt-3"><dt class="text-white/60">Finished Board Thickness</dt><dd class="font-medium text-white">1.6 mm</dd></div></dl>
+          </div>
+        </div>
+      </div>
+
+      <!-- Duplicates for seamless loop -->
+      <div class="shrink-0 w-80 mx-3" data-true-original-class="shrink-0 w-80 mx-3" data-original-class="shrink-0 w-80 mx-3">
+        <div class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden" data-true-original-class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden" data-original-class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden">
+          <img data-motion="image" class="h-60 w-full object-contain" src="./pcbs/10-layer-pcb-1.png" alt="10-layer high-density interconnect PCB" loading="lazy">
+          <div class="p-6" data-true-original-class="p-6" data-original-class="p-6">
+            <h3 class="mb-4 text-xl font-semibold leading-7 text-white">10-Layer HDI Control PCB</h3>
+            <dl class="divide-y divide-white/10 border-t border-white/10 text-sm"><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Layers</dt><dd class="font-medium text-white">10 Layers</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Material</dt><dd class="font-medium text-white">High-Tg FR-4</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Surface Finish</dt><dd class="font-medium text-white">ENIG</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Application</dt><dd class="font-medium text-white">Industrial Control</dd></div><div class="grid grid-cols-[42%_58%] gap-3 pt-3"><dt class="text-white/60">Finished Board Thickness</dt><dd class="font-medium text-white">1.6 mm</dd></div></dl>
+          </div>
+        </div>
+      </div>
+
+      <div class="shrink-0 w-80 mx-3" data-true-original-class="shrink-0 w-80 mx-3" data-original-class="shrink-0 w-80 mx-3">
+        <div class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden" data-true-original-class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden" data-original-class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden">
+          <img data-motion="image" class="h-60 w-full object-contain" src="./pcbs/12Layer-FR4-ISOLA-370HR-Tg170.jpg" alt="12-layer Isola high-temperature PCB" loading="lazy">
+          <div class="p-6" data-true-original-class="p-6" data-original-class="p-6">
+            <h3 class="mb-4 text-xl font-semibold leading-7 text-white">12-Layer High-Tg Multilayer PCB</h3>
+            <dl class="divide-y divide-white/10 border-t border-white/10 text-sm"><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Layers</dt><dd class="font-medium text-white">12 Layers</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Material</dt><dd class="font-medium text-white">Isola 370HR Tg170</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Surface Finish</dt><dd class="font-medium text-white">ENIG</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Application</dt><dd class="font-medium text-white">Telecommunications</dd></div><div class="grid grid-cols-[42%_58%] gap-3 pt-3"><dt class="text-white/60">Finished Board Thickness</dt><dd class="font-medium text-white">1.6 mm</dd></div></dl>
+          </div>
+        </div>
+      </div>
+
+      <div class="shrink-0 w-80 mx-3" data-true-original-class="shrink-0 w-80 mx-3" data-original-class="shrink-0 w-80 mx-3">
+        <div class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden" data-true-original-class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden" data-original-class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden">
+          <img data-motion="image" class="h-60 w-full object-contain" src="./pcbs/4_layer_60mil_rogers4350b.jpg" alt="4-layer Rogers 4350B radio-frequency PCB" loading="lazy">
+          <div class="p-6" data-true-original-class="p-6" data-original-class="p-6">
+            <h3 class="mb-4 text-xl font-semibold leading-7 text-white">4-Layer Rogers RF PCB</h3>
+            <dl class="divide-y divide-white/10 border-t border-white/10 text-sm"><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Layers</dt><dd class="font-medium text-white">4 Layers</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Material</dt><dd class="font-medium text-white">Rogers 4350B</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Surface Finish</dt><dd class="font-medium text-white">Immersion Gold</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Application</dt><dd class="font-medium text-white">RF Communications</dd></div><div class="grid grid-cols-[42%_58%] gap-3 pt-3"><dt class="text-white/60">Finished Board Thickness</dt><dd class="font-medium text-white">1.52 mm</dd></div></dl>
+          </div>
+        </div>
+      </div>
+
+      <div class="shrink-0 w-80 mx-3" data-true-original-class="shrink-0 w-80 mx-3" data-original-class="shrink-0 w-80 mx-3">
+        <div class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden" data-true-original-class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden" data-original-class="bg-slate-50 dark:bg-neutral-900 rounded-3xl overflow-hidden">
+          <img data-motion="image" class="h-60 w-full object-contain" src="./pcbs/4_layer_hybrid_pcb_board_ro4003c_and_fr_4-.jpg" alt="4-layer hybrid Rogers RO4003C and FR-4 PCB" loading="lazy">
+          <div class="p-6" data-true-original-class="p-6" data-original-class="p-6">
+            <h3 class="mb-4 text-xl font-semibold leading-7 text-white">4-Layer Hybrid RF PCB</h3>
+            <dl class="divide-y divide-white/10 border-t border-white/10 text-sm"><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Layers</dt><dd class="font-medium text-white">4 Layers</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Material</dt><dd class="font-medium text-white">RO4003C + FR-4</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Surface Finish</dt><dd class="font-medium text-white">ENIG</dd></div><div class="grid grid-cols-[42%_58%] gap-3 py-3"><dt class="text-white/60">Application</dt><dd class="font-medium text-white">Microwave Systems</dd></div><div class="grid grid-cols-[42%_58%] gap-3 pt-3"><dt class="text-white/60">Finished Board Thickness</dt><dd class="font-medium text-white">1.6 mm</dd></div></dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+    <section aria-labelledby="quote-cta-title" class="border-t border-edge bg-pistachio py-12 sm:py-14 lg:py-16">
+      <div class="mx-auto grid max-w-7xl items-center gap-7 px-4 sm:px-6 lg:grid-cols-[minmax(0,7fr)_minmax(240px,3fr)] lg:gap-12 lg:px-8">
+        <div>
+          <h2 id="quote-cta-title" class="max-w-3xl font-display text-[28px] font-light leading-[1.1] tracking-[-0.035em] text-ink sm:text-[30px] lg:text-[32px]">
+            Get a Fast Quote for Your PCB Project.
+          </h2>
+          <p class="mt-4 max-w-3xl text-sm leading-6 text-sub sm:text-base sm:leading-7">
+            XXX specializes in high-layer-count PCBs, exotic materials, laser-drilled microvias, blind and buried vias, and advanced via filling, all manufactured to meet strict IPC Class 2 and Class 3 requirements.
+          </p>
+        </div>
+
+        <div class="flex lg:justify-end">
+          <a href="mailto:?subject=PCB%20Quote%20Request" class="inline-flex min-h-11 w-full cursor-pointer items-center justify-center rounded-full border-2 border-action bg-action px-6 py-2.5 text-center text-[13px] font-bold tracking-[0.04em] text-white transition-colors duration-200 hover:border-[#d97700] hover:bg-[#d97700] focus:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-4 focus-visible:ring-offset-pistachio sm:w-auto">
+            REQUEST A QUOTE NOW
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    const capabilityTabs = Array.from(document.querySelectorAll('[data-capability-tab]'));
+    const capabilityPanels = Array.from(document.querySelectorAll('.capability-panel'));
+
+    function activateCapabilityTab(tab, moveFocus = true) {
+      const targetId = tab.dataset.capabilityTab;
+
+      capabilityTabs.forEach((item) => {
+        const isActive = item === tab;
+        item.setAttribute('aria-selected', String(isActive));
+        item.tabIndex = isActive ? 0 : -1;
+      });
+
+      capabilityPanels.forEach((panel) => {
+        panel.hidden = panel.id !== targetId;
+        panel.classList.remove('is-entering');
+      });
+
+      const activePanel = document.getElementById(targetId);
+      requestAnimationFrame(() => activePanel.classList.add('is-entering'));
+      window.setTimeout(() => activePanel.classList.remove('is-entering'), 240);
+
+      if (moveFocus) tab.focus();
+    }
+
+    capabilityTabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => activateCapabilityTab(tab, false));
+      tab.addEventListener('keydown', (event) => {
+        let nextIndex = index;
+        if (event.key === 'ArrowRight') nextIndex = (index + 1) % capabilityTabs.length;
+        else if (event.key === 'ArrowLeft') nextIndex = (index - 1 + capabilityTabs.length) % capabilityTabs.length;
+        else if (event.key === 'Home') nextIndex = 0;
+        else if (event.key === 'End') nextIndex = capabilityTabs.length - 1;
+        else return;
+
+        event.preventDefault();
+        activateCapabilityTab(capabilityTabs[nextIndex]);
+      });
+    });
+
+    const viewCapabilitiesButton = document.getElementById('view-capabilities-button');
+    const capabilitiesSection = document.getElementById('pcb-capabilities');
+
+    viewCapabilitiesButton?.addEventListener('click', () => {
+      if (!capabilitiesSection) return;
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      capabilitiesSection.scrollIntoView({
+        behavior: prefersReducedMotion ? 'auto' : 'smooth',
+        block: 'start'
+      });
+    });
+  </script>
+</body>
+</html>
